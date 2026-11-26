@@ -1,0 +1,48 @@
+PASS public index.html
+PASS public about.html
+PASS public how-it-works.html
+PASS public login.html
+PASS public register.html
+PASS public forgot-password.html
+PASS public 404.html
+PASS registration form shows validation errors when empty
+PASS forgot password: OTP step shown with generic message
+PASS forgot password: OTP available (dev mode shows it because SMTP is not configured)
+PASS forgot password: wrong OTP is rejected with an error message
+PASS forgot password: mismatched passwords are caught in the browser
+PASS forgot password: password reset completed with the correct OTP
+PASS forgot password: login works with the new password
+PASS donor/dashboard.html
+PASS donor/create.html
+PASS donor/donations.html
+PASS donor/requests.html
+PASS donor/profile.html
+PASS donor created donation via UI; priority panel + recommended action shown
+PASS explanation reasons are listed
+PASS create form shows server validation errors
+PASS receiver/dashboard.html
+PASS receiver/available.html
+PASS receiver/nearby.html
+PASS receiver/requests.html
+PASS receiver/history.html
+PASS receiver/profile.html
+PASS receiver/donation.html?id=6af9526ecdbc08c3f4f3b783
+PASS receiver requested pickup through UI
+PASS unverified receiver: request form disabled with explanation
+PASS donor accepted request via UI; receiver contact revealed
+PASS receiver picked up + completed; shows in Collection History
+PASS admin/dashboard.html
+PASS admin/users.html
+PASS admin/verification.html
+PASS admin/donations.html
+PASS admin/high-risk.html
+PASS admin/expired.html
+PASS admin/requests.html
+PASS admin/analytics.html
+PASS admin sees pending NGO with a Verify button
+PASS donor opening an admin page is redirected away
+PASS receiver/available.html
+PASS mobile layout has no horizontal overflow
+PASS mobile menu opens sidebar
+
+All UI checks passed

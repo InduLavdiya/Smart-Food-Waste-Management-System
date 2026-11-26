@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Food Waste · Connect surplus food with verified receivers</title>
+<meta name="description" content="Student prototype that connects food donors with verified receiving organizations and recommends urgent actions to reduce avoidable food waste.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/public.css">
+</head>
+<body data-pub="home">
+<a class="skip" href="#main">Skip to content</a>
+<div id="pub-nav"></div>
+<main id="main">
+
+<section class="hero"><div class="inner">
+  <div>
+    <span class="badge">Student capstone prototype</span>
+    <h1 class="mt">Less avoidable food waste. Faster, safer hand-offs.</h1>
+    <p class="lead">Smart Food Waste connects people and businesses with surplus food to <b>verified receiving organizations</b>, and flags donations that are at risk of going uncollected so the right action can be taken in time.</p>
+    <div class="row mt" id="hero-cta">
+      <a class="btn primary lg" href="register.html">Create an account</a>
+      <a class="btn lg" href="login.html">Log in</a>
+      <a class="btn lg" href="how-it-works.html">How it works</a>
+    </div>
+    <p class="tiny faint mt">This is a prototype built for learning. Demo accounts and synthetic data only; it is not a live donation service.</p>
+  </div>
+  <div class="panel" aria-label="Example recommendation (illustrative)">
+    <div class="row between"><b>Example recommendation</b><span class="badge gray">Illustrative example</span></div>
+    <p class="small muted mt">Scenario: 100 kg of cooked biryani, pickup deadline in 45 minutes, one suitable receiver nearby whose capacity is 40 kg.</p>
+    <div class="row"><span class="badge urgent">URGENT</span> <span class="badge bad">Priority: High</span></div>
+    <div class="reco urgent mt"><b>Recommended action</b><br>Notify additional eligible receivers and consider splitting the donation because the available receiver cannot accept the complete quantity.</div>
+    <div class="pp"><div class="kv">
+      <div><b>45 min</b><span>Time remaining</span></div>
+      <div><b>1</b><span>Suitable receivers</span></div>
+      <div><b>40 kg</b><span>Largest receiver capacity</span></div>
+      <div><b>100 kg</b><span>Quantity offered</span></div></div></div>
+    <p class="tiny faint">Static example for explanation only; not real data.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="inner">
+  <h2>Who it is for</h2>
+  <div class="grid g3 mt">
+    <div class="card feature"><div class="ico">🍱</div><h3>Donors</h3><p class="muted">Restaurants, caterers, hostels, hotels, supermarkets or households list surplus food with quantity, storage, allergens and a pickup deadline, and see how urgent it is.</p></div>
+    <div class="card feature"><div class="ico">🤝</div><h3>Receivers</h3><p class="muted">Registered NGOs, food banks, shelters and similar organizations browse suitable donations and request what they can actually collect and store.</p></div>
+    <div class="card feature"><div class="ico">🛡️</div><h3>Admins</h3><p class="muted">Admins verify receiving organizations before they can request food, and monitor high-risk and expired donations.</p></div>
+  </div>
+</div></section>
+
+<section class="section alt"><div class="inner">
+  <h2>Dynamic Priority &amp; Action Recommendation</h2>
+  <p class="muted prose" style="margin-left:0">Every donation gets a <b>risk estimate</b> (how likely it is to go uncollected) and a <b>priority level</b> with a plain-language <b>recommended action</b>. The priority engine combines the risk estimate with things the model does not see on its own: time left, how many suitable verified receivers exist, how far the nearest one is, and whether any single receiver can take the whole quantity.</p>
+  <div class="grid g3 mt">
+    <div class="card"><h3>1. Predict risk</h3><p class="small muted">A small machine-learning model estimates the chance a donation is left uncollected. If the ML service is offline, a simple fallback rule is used and labelled as such.</p></div>
+    <div class="card"><h3>2. Apply rules</h3><p class="small muted">Rules adjust priority using deadline, receiver count, distance and capacity. Expiry and food-safety rules always override the prediction.</p></div>
+    <div class="card"><h3>3. Recommend</h3><p class="small muted">The donor sees an action (for example: notify more receivers, split the donation) with the reasons behind it.</p></div>
+  </div>
+  <div class="banner warn mt"><b>Honest limits.</b> The model was trained on 1,000 <b>synthetic</b> records, and the priority thresholds are configurable demo rules. Neither has been validated on real donations, so treat the output as a prototype demonstration, not as operational advice.</div>
+</div></section>
+
+<section class="section"><div class="inner">
+  <h2>What you can try</h2>
+  <ul class="checklist">
+    <li>Register as a donor or as a receiving organization.</li>
+    <li>Create a donation with photos, allergens, location and deadline.</li>
+    <li>See the risk, priority and recommended action explained.</li>
+    <li>Request, accept, pick up and complete a donation end to end.</li>
+  </ul>
+  <div class="row mt"><a class="btn primary" href="register.html">Get started</a><a class="btn" href="about.html">About this project</a></div>
+</div></section>
+
+</main>
+<div id="pub-footer"></div>
+<script src="js/common.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>

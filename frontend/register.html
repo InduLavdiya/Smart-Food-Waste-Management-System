@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register · Smart Food Waste</title>
+<meta name="description" content="Create a donor or receiver account.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/public.css">
+</head>
+<body data-pub="register">
+<a class="skip" href="#main">Skip to content</a>
+<div id="pub-nav"></div>
+<main id="main">
+
+<div class="auth-wrap"><div class="auth-card card">
+  <h1 style="font-size:1.7rem">Create an account</h1>
+  <div id="already" class="hidden"></div>
+  <form id="reg-form" novalidate>
+    <div class="seg" role="group" aria-label="Account type"><button type="button" data-role="donor" class="on" aria-pressed="true">I am a donor</button><button type="button" data-role="receiver" aria-pressed="false">I represent a receiving organization</button></div>
+    <div id="form-error" class="banner bad hidden" role="alert"></div>
+    <div id="receiver-note" class="banner info small hidden">Receiving organizations must be <b>verified by an admin</b> before they can request food. You can log in straight away while you wait.</div>
+    <div class="grid g2">
+      <div class="field"><label for="name">Your full name *</label><input id="name" name="name" autocomplete="name" maxlength="100" required><div class="err" data-for="name"></div></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20"><div class="err" data-for="phone"></div></div>
+    </div>
+    <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err" data-for="email"></div></div>
+    <div class="field"><label for="password">Password *</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required><div class="hint">8 to 72 characters with at least one letter and one number.</div><div class="err" data-for="password"></div></div>
+    <div class="grid g2">
+      <div class="field"><label for="city">City *</label><select id="city" name="city" required><option value="">Loading…</option></select><div class="err" data-for="city"></div></div>
+      <div class="field"><label for="address">Address</label><input id="address" name="address" autocomplete="street-address" maxlength="300"><div class="err" data-for="address"></div></div>
+    </div>
+
+    <div id="donor-fields">
+      <div class="grid g2">
+        <div class="field"><label for="donorType">Donor type</label><select id="donorType" name="donorType"></select><div class="err" data-for="donorType"></div></div>
+        <div class="field"><label for="businessName">Business name (optional)</label><input id="businessName" name="businessName" maxlength="120"><div class="err" data-for="businessName"></div></div>
+      </div>
+    </div>
+
+    <div id="receiver-fields" class="hidden">
+      <h3 class="mt">Organization</h3>
+      <div class="grid g2">
+        <div class="field"><label for="orgName">Organization name *</label><input id="orgName" name="orgName" maxlength="150"><div class="err" data-for="orgName"></div></div>
+        <div class="field"><label for="orgType">Organization type *</label><select id="orgType" name="orgType"></select><div class="err" data-for="orgType"></div></div>
+        <div class="field"><label for="registrationNumber">Registration number</label><input id="registrationNumber" name="registrationNumber" maxlength="60"><div class="err" data-for="registrationNumber"></div></div>
+        <div class="field"><label for="contactPerson">Contact person</label><input id="contactPerson" name="contactPerson" maxlength="100"><div class="err" data-for="contactPerson"></div></div>
+      </div>
+      <div class="field"><label for="capacityKg">Capacity per collection (kg) *</label><input id="capacityKg" name="capacityKg" type="number" min="1" max="100000" step="any"><div class="hint">The most food you can store and serve from one collection.</div><div class="err" data-for="capacityKg"></div></div>
+      <div class="field"><label for="description">Description</label><textarea id="description" name="description" maxlength="600"></textarea><div class="err" data-for="description"></div></div>
+      <div class="field"><label id="cat-l">Accepted food categories *</label><div class="checks" id="acceptedCategories" role="group" aria-labelledby="cat-l"></div><div class="err" data-for="acceptedCategories"></div></div>
+      <div class="field"><label id="sto-l">Storage capabilities</label><div class="checks" id="storageCapabilities" role="group" aria-labelledby="sto-l"></div><div class="err" data-for="storageCapabilities"></div></div>
+    </div>
+    <button class="btn primary lg" style="width:100%" type="submit" id="reg-btn">Create account</button>
+    <p class="tiny faint mt">Prototype only. Do not enter sensitive personal data.</p>
+  </form>
+  <p class="small muted mt">Already registered? <a href="login.html">Log in</a>.</p>
+</div></div>
+
+</main>
+<div id="pub-footer"></div>
+<script src="js/common.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>

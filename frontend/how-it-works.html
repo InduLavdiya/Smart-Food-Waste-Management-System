@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works · Smart Food Waste</title>
+<meta name="description" content="Donor flow, receiver flow, verification, the priority engine and donation statuses.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/public.css">
+</head>
+<body data-pub="how">
+<a class="skip" href="#main">Skip to content</a>
+<div id="pub-nav"></div>
+<main id="main">
+
+<section class="section"><div class="prose">
+  <h1>How it works</h1>
+  <p class="lead muted">From listing surplus food to a completed collection, in plain steps.</p>
+
+  <h2>Donor flow</h2>
+  <ol class="steps-list">
+    <li><b>Register</b> as a donor (restaurant, caterer, hostel, hotel, supermarket or household).</li>
+    <li><b>Create a donation</b>: food, category, quantity, storage, ingredients, allergens, location, pickup deadline (up to 72 hours ahead) and up to 3 photos.</li>
+    <li><b>Review the risk and recommended action</b> shown right after you save. You can recalculate it at any time.</li>
+    <li><b>Respond to requests</b>: accept or reject each pickup request. Contact details are shared once you accept.</li>
+    <li><b>Confirm completion</b> after the food is collected.</li>
+  </ol>
+
+  <h2>Receiver flow</h2>
+  <ol class="steps-list">
+    <li><b>Register</b> an organization with its type, capacity, accepted categories and storage capabilities.</li>
+    <li><b>Wait for verification</b> by an admin. Unverified organizations can browse their profile but cannot request food.</li>
+    <li><b>Browse or filter nearby donations</b> that match your categories and storage.</li>
+    <li><b>Request a quantity</b> you can really take. Partial requests let several receivers share a large donation.</li>
+    <li><b>Pick up and mark completed</b> once the donor has accepted.</li>
+  </ol>
+
+  <h2>Admin verification</h2>
+  <p>Admins review each new organization (name, type, registration number, contact) and verify or reject it. Admins can also suspend accounts, remove unsafe donations and view analytics. There is no self-service admin registration.</p>
+
+  <h2>Dynamic priority engine</h2>
+  <p>The engine runs when a donation is created, edited, requested or recalculated. It starts from the ML risk estimate, then applies rules for time remaining, number of suitable verified receivers, distance to the nearest one and whether any receiver can take the whole quantity. The result is a priority (Low, Medium, High, or Expired, Safety Hold, Closed), an optional URGENT flag, a recommended action and a list of reasons.</p>
+  <div class="banner warn">Prototype: the model uses synthetic training data and the thresholds are demo rules. Expiry and safety rules always win over the ML prediction.</div>
+
+  <h2>Donation statuses</h2>
+  <div class="steps" id="flow-steps" aria-label="Normal status flow">
+    <div class="step done">Available</div><div class="step done">Requested</div><div class="step done">Accepted</div><div class="step done">Picked Up</div><div class="step done">Completed</div>
+  </div>
+  <div class="table-wrap mt"><table>
+    <thead><tr><th>Status</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><span class="badge info">Available</span></td><td>Listed and open for requests.</td></tr>
+      <tr><td><span class="badge warn">Requested</span></td><td>At least one receiver has asked for it; waiting for the donor.</td></tr>
+      <tr><td><span class="badge ok">Accepted</span></td><td>The donor accepted a request; quantity is reserved.</td></tr>
+      <tr><td><span class="badge ok">Picked Up</span></td><td>The receiver collected the food.</td></tr>
+      <tr><td><span class="badge ok">Completed</span></td><td>Hand-off confirmed.</td></tr>
+      <tr><td><span class="badge bad">Rejected</span></td><td>Removed or declined and no longer available.</td></tr>
+      <tr><td><span class="badge gray">Cancelled</span></td><td>The donor cancelled the donation; open requests are cancelled.</td></tr>
+      <tr><td><span class="badge bad">Expired</span></td><td>The pickup deadline passed before collection.</td></tr>
+    </tbody></table></div>
+  <div class="row mt"><a class="btn primary" href="register.html">Create an account</a><a class="btn" href="login.html">Log in</a></div>
+</div></section>
+
+</main>
+<div id="pub-footer"></div>
+<script src="js/common.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>

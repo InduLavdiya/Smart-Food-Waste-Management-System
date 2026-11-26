@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-11-07T00:58:02.619886+00:00",
+  "sklearn_version": "1.9.1",
+  "data_note": "SYNTHETIC prototype dataset (1,000 records). Not real-world data.",
+  "split": {
+    "train": 800,
+    "test": 200,
+    "train_uncollected_rate": 0.246,
+    "test_uncollected_rate": 0.245
+  },
+  "cross_validation_on_train": [
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 0.595,
+      "cv_pr_auc": 0.336
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 0.573,
+      "cv_pr_auc": 0.307
+    },
+    {
+      "model": "Gradient Boosting (default)",
+      "cv_roc_auc": 0.509,
+      "cv_pr_auc": 0.265
+    },
+    {
+      "model": "Gradient Boosting (regularised)",
+      "cv_roc_auc": 0.551,
+      "cv_pr_auc": 0.289
+    }
+  ],
+  "selected_model": "Logistic Regression",
+  "selected_threshold": 0.36,
+  "threshold_rule": "max F1 on out-of-fold TRAIN probabilities subject to recall>=0.50; test set was NOT used to choose it",
+  "risk_bands": {
+    "low_max": 0.384,
+    "high_min": 0.585
+  },
+  "heldout_test": {
+    "roc_auc": 0.586,
+    "pr_auc": 0.334,
+    "baseline_pr_auc_prevalence": 0.245,
+    "at_selected_threshold": {
+      "threshold": 0.36,
+      "precision": 0.27,
+      "recall": 0.837,
+      "f1": 0.408,
+      "f2": 0.589,
+      "confusion_matrix": {
+        "tn": 40,
+        "fp": 111,
+        "fn": 8,
+        "tp": 41
+      }
+    },
+    "at_original_notebook_threshold_0.20": {
+      "threshold": 0.2,
+      "precision": 0.244,
+      "recall": 0.98,
+      "f1": 0.39,
+      "f2": 0.611,
+      "confusion_matrix": {
+        "tn": 2,
+        "fp": 149,
+        "fn": 1,
+        "tp": 48
+      }
+    },
+    "at_0.50_for_reference": {
+      "threshold": 0.5,
+      "precision": 0.302,
+      "recall": 0.592,
+      "f1": 0.4,
+      "f2": 0.497,
+      "confusion_matrix": {
+        "tn": 84,
+        "fp": 67,
+        "fn": 20,
+        "tp": 29
+      }
+    },
+    "proba_quantiles": {
+      "0.5": 0.485,
+      "0.75": 0.61,
+      "0.9": 0.706,
+      "0.95": 0.761,
+      "1.0": 0.813
+    }
+  },
+  "trivial_baseline_flag_everything": {
+    "precision": 0.245,
+    "recall": 1.0,
+    "f1": 0.394,
+    "note": "Flagging every donation as Uncollected already gives this F1; the model's F1 is barely above it."
+  },
+  "legacy_reproduction": {
+    "note": "Original notebook procedure re-run with the installed scikit-learn version (encoder fitted before the split; threshold inspected on the test set).",
+    "gradient_boosting_default": {
+      "roc_auc": 0.577,
+      "threshold": 0.2,
+      "precision": 0.297,
+      "recall": 0.612,
+      "f1": 0.4,
+      "f2": 0.505,
+      "confusion_matrix": {
+        "tn": 80,
+        "fp": 71,
+        "fn": 19,
+        "tp": 30
+      }
+    }
+  },
+  "original_notebook_reference": {
+    "note": "Values read from the original notebook outputs; preserved, not re-derived.",
+    "gradient_boosting_threshold_0.20": {
+      "precision": 0.3,
+      "recall": 0.612,
+      "f1": 0.403
+    },
+    "issue_1": "ColumnTransformer was fit on the full dataset before train_test_split.",
+    "issue_2": "Threshold 0.20 was chosen by inspecting held-out test metrics."
+  }
+}

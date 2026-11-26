@@ -1,0 +1,33 @@
+{
+  "name": "smart-food-waste-backend",
+  "version": "1.0.0",
+  "description": "Smart Food Waste Management System - Express/MongoDB API (student prototype)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node ../database/seed.js",
+    "seed:demo": "node ../database/seed.js --demo",
+    "test": "node --test --test-concurrency=1 ../tests/backend/integration.test.js ../tests/backend/forgot_password.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "chart.js": "^4.6.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.3",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.12.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.5.0"
+  },
+  "devDependencies": {
+    "smtp-server": "^3.21.4"
+  }
+}

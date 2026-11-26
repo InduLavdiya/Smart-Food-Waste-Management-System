@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/claude/smart-food-waste
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 14 items
+
+tests/ml/test_ml.py::test_health PASSED                                  [  7%]
+tests/ml/test_ml.py::test_predict_ok PASSED                              [ 14%]
+tests/ml/test_ml.py::test_predict_missing_field PASSED                   [ 21%]
+tests/ml/test_ml.py::test_predict_bad_category_and_negative PASSED       [ 28%]
+tests/ml/test_ml.py::test_predict_not_json PASSED                        [ 35%]
+tests/ml/test_ml.py::test_predict_unknown_city_warns PASSED              [ 42%]
+tests/ml/test_ml.py::test_pipeline_matches_training_schema PASSED        [ 50%]
+tests/ml/test_ml.py::test_spec_example_is_urgent PASSED                  [ 57%]
+tests/ml/test_ml.py::test_low_risk_normal PASSED                         [ 64%]
+tests/ml/test_ml.py::test_no_receiver_action PASSED                      [ 71%]
+tests/ml/test_ml.py::test_expired_overrides_ml PASSED                    [ 78%]
+tests/ml/test_ml.py::test_food_safety_overrides_ml PASSED                [ 85%]
+tests/ml/test_ml.py::test_config_override PASSED                         [ 92%]
+tests/ml/test_ml.py::test_priority_route PASSED                          [100%]
+
+============================== 14 passed in 0.98s ==============================

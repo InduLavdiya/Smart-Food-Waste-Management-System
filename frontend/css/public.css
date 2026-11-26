@@ -1,0 +1,21 @@
+.skip { position: absolute; left: -999px; top: 0; background: var(--primary); color: #fff; padding: .5rem 1rem; z-index: 100; } .skip:focus { left: 0; }
+.pub-nav .brand { margin: 0; }
+.pub-nav .menu-toggle { display: none; margin-left: auto; }
+.checklist { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .5rem; }
+.checklist li::before { content: "✓"; color: var(--ok); font-weight: 700; margin-right: .6rem; }
+.steps-list { padding-left: 1.2rem; } .steps-list li { margin-bottom: .6rem; }
+.footer .cols { max-width: 1100px; margin: 0 auto; display: flex; gap: 1.5rem; justify-content: space-between; flex-wrap: wrap; }
+.footer a { color: var(--muted); margin-right: 1rem; }
+.auth-card .seg { display: flex; } .auth-card .seg button { flex: 1; }
+.hero .panel .reco { margin-bottom: 1rem; }
+@media (max-width: 640px) {
+  .pub-nav { padding: .7rem 16px; }
+  .pub-nav .menu-toggle { display: inline-flex; }
+  .pub-nav .links { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: .4rem; margin-left: 0; }
+  .pub-nav .links.open { display: flex; }
+  .pub-nav .links a { padding: .4rem 0; }
+  .hero h1 { font-size: 1.9rem; }
+  .auth-card .seg button { font-size: .85rem; padding: .55rem .5rem; }
+  .hero, .section { padding-left: 16px; padding-right: 16px; }
+}
+html, body { overflow-x: hidden; }

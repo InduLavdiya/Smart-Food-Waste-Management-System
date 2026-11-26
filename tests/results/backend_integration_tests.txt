@@ -1,0 +1,438 @@
+
+> smart-food-waste-backend@1.0.0 test
+> node --test --test-concurrency=1 ../tests/backend/integration.test.js ../tests/backend/forgot_password.test.js
+
+TAP version 13
+# ◇ injected env (8) from ../.env
+# Subtest: forgot password with e-mail OTP
+    # Subtest: gives the same generic answer for an unknown e-mail and creates nothing
+    ok 1 - gives the same generic answer for an unknown e-mail and creates nothing
+      ---
+      duration_ms: 57.349372
+      type: 'test'
+      ...
+    # Subtest: rejects an invalid e-mail format with 422
+    ok 2 - rejects an invalid e-mail format with 422
+      ---
+      duration_ms: 4.464121
+      type: 'test'
+      ...
+# [mail:console] SMTP is not configured, so this e-mail was NOT sent.
+#   To: flow@t.local
+#   Subject: Your Smart Food Waste password-reset OTP
+#   Hello Test User,
+#   
+#   Your Smart Food Waste password-reset OTP is: 261585
+#   
+#   It is valid for 10 minutes. If you did not request this, ignore this e-mail; your password will not change.
+    # Subtest: full flow: OTP -> new password -> old password and old tokens stop working
+    ok 3 - full flow: OTP -> new password -> old password and old tokens stop working
+      ---
+      duration_ms: 2106.868263
+      type: 'test'
+      ...
+# [mail:console] SMTP is not configured, so this e-mail was NOT sent.
+#   To: cool@t.local
+#   Subject: Your Smart Food Waste password-reset OTP
+#   Hello Test User,
+#   
+#   Your Smart Food Waste password-reset OTP is: 949201
+#   
+#   It is valid for 10 minutes. If you did not request this, ignore this e-mail; your password will not change.
+    # Subtest: applies a resend cool-down (second request does not replace the OTP)
+    ok 4 - applies a resend cool-down (second request does not replace the OTP)
+      ---
+      duration_ms: 299.778073
+      type: 'test'
+      ...
+# [mail:console] SMTP is not configured, so this e-mail was NOT sent.
+#   To: lock@t.local
+#   Subject: Your Smart Food Waste password-reset OTP
+#   Hello Test User,
+#   
+#   Your Smart Food Waste password-reset OTP is: 726989
+#   
+#   It is valid for 10 minutes. If you did not request this, ignore this e-mail; your password will not change.
+    # Subtest: locks the OTP after too many wrong attempts
+    ok 5 - locks the OTP after too many wrong attempts
+      ---
+      duration_ms: 52.675408
+      type: 'test'
+      ...
+# [mail:console] SMTP is not configured, so this e-mail was NOT sent.
+#   To: exp@t.local
+#   Subject: Your Smart Food Waste password-reset OTP
+#   Hello Test User,
+#   
+#   Your Smart Food Waste password-reset OTP is: 922208
+#   
+#   It is valid for 10 minutes. If you did not request this, ignore this e-mail; your password will not change.
+    # Subtest: rejects an expired OTP
+    ok 6 - rejects an expired OTP
+      ---
+      duration_ms: 18.333326
+      type: 'test'
+      ...
+# [mail:console] SMTP is not configured, so this e-mail was NOT sent.
+#   To: two@t.local
+#   Subject: Your Smart Food Waste password-reset OTP
+#   Hello Test User,
+#   
+#   Your Smart Food Waste password-reset OTP is: 505518
+#   
+#   It is valid for 10 minutes. If you did not request this, ignore this e-mail; your password will not change.
+# [mail:console] SMTP is not configured, so this e-mail was NOT sent.
+#   To: two@t.local
+#   Subject: Your Smart Food Waste password-reset OTP
+#   Hello Test User,
+#   
+#   Your Smart Food Waste password-reset OTP is: 695388
+#   
+#   It is valid for 10 minutes. If you did not request this, ignore this e-mail; your password will not change.
+    # Subtest: a new OTP invalidates the previous one
+    ok 7 - a new OTP invalidates the previous one
+      ---
+      duration_ms: 300.90563
+      type: 'test'
+      ...
+    # Subtest: sends no OTP to suspended accounts and rejects non-numeric OTPs
+    ok 8 - sends no OTP to suspended accounts and rejects non-numeric OTPs
+      ---
+      duration_ms: 9.006399
+      type: 'test'
+      ...
+    # Subtest: delivers the OTP by real SMTP when configured, and then never returns it in the API response
+    ok 9 - delivers the OTP by real SMTP when configured, and then never returns it in the API response
+      ---
+      duration_ms: 683.416391
+      type: 'test'
+      ...
+    1..9
+ok 1 - forgot password with e-mail OTP
+  ---
+  duration_ms: 3632.73086
+  type: 'suite'
+  ...
+# ◇ injected env (8) from ../.env
+# Subtest: health & ML service
+    # Subtest: API health reports ML service reachable
+    ok 1 - API health reports ML service reachable
+      ---
+      duration_ms: 35.348416
+      type: 'test'
+      ...
+    1..1
+ok 2 - health & ML service
+  ---
+  duration_ms: 144.734296
+  type: 'suite'
+  ...
+# Subtest: registration, login, auth
+    # Subtest: registers donor, 3 receivers; returns JWT and no password hash
+    ok 1 - registers donor, 3 receivers; returns JWT and no password hash
+      ---
+      duration_ms: 1512.181444
+      type: 'test'
+      ...
+    # Subtest: stores password hashed with bcrypt
+    ok 2 - stores password hashed with bcrypt
+      ---
+      duration_ms: 2.226613
+      type: 'test'
+      ...
+    # Subtest: rejects duplicate email (409), weak password (422), bad role (422), admin self-registration (422)
+    ok 3 - rejects duplicate email (409), weak password (422), bad role (422), admin self-registration (422)
+      ---
+      duration_ms: 9.548114
+      type: 'test'
+      ...
+    # Subtest: login works; wrong password and unknown email give the same 401
+    ok 4 - login works; wrong password and unknown email give the same 401
+      ---
+      duration_ms: 572.445806
+      type: 'test'
+      ...
+    # Subtest: admin logs in
+    ok 5 - admin logs in
+      ---
+      duration_ms: 7.044225
+      type: 'test'
+      ...
+    # Subtest: protected routes need a valid token
+    ok 6 - protected routes need a valid token
+      ---
+      duration_ms: 5.53658
+      type: 'test'
+      ...
+    1..6
+ok 3 - registration, login, auth
+  ---
+  duration_ms: 2109.511101
+  type: 'suite'
+  ...
+# Subtest: role-based access control
+    # Subtest: donor cannot browse donations / admin routes; receiver cannot create donations; non-admin gets 403 on admin API
+    ok 1 - donor cannot browse donations / admin routes; receiver cannot create donations; non-admin gets 403 on admin API
+      ---
+      duration_ms: 13.379764
+      type: 'test'
+      ...
+    1..1
+ok 4 - role-based access control
+  ---
+  duration_ms: 13.579217
+  type: 'suite'
+  ...
+# Subtest: NGO verification
+    # Subtest: unverified receiver cannot request a donation
+    ok 1 - unverified receiver cannot request a donation
+      ---
+      duration_ms: 8.407841
+      type: 'test'
+      ...
+    # Subtest: admin sees pending orgs; rejection requires a reason; verify/reject work
+    ok 2 - admin sees pending orgs; rejection requires a reason; verify/reject work
+      ---
+      duration_ms: 63.245044
+      type: 'test'
+      ...
+    1..2
+ok 5 - NGO verification
+  ---
+  duration_ms: 71.810054
+  type: 'suite'
+  ...
+# Subtest: donation creation & validation
+    # Subtest: validates input server-side
+    ok 1 - validates input server-side
+      ---
+      duration_ms: 22.544032
+      type: 'test'
+      ...
+    # Subtest: creates the spec-style donation (100 kg, 45 min) with image, ML risk and URGENT recommendation with reasons
+    ok 2 - creates the spec-style donation (100 kg, 45 min) with image, ML risk and URGENT recommendation with reasons
+      ---
+      duration_ms: 32.362109
+      type: 'test'
+      ...
+    # Subtest: uploaded image is served and non-images are rejected
+    ok 3 - uploaded image is served and non-images are rejected
+      ---
+      duration_ms: 17.960253
+      type: 'test'
+      ...
+    # Subtest: donor lists only own donations; other donor cannot open it
+    ok 4 - donor lists only own donations; other donor cannot open it
+      ---
+      duration_ms: 20.38365
+      type: 'test'
+      ...
+    1..4
+ok 6 - donation creation & validation
+  ---
+  duration_ms: 93.468754
+  type: 'suite'
+  ...
+# Subtest: receiver browsing
+    # Subtest: lists, searches and filters donations; urgent first; includes match info
+    ok 1 - lists, searches and filters donations; urgent first; includes match info
+      ---
+      duration_ms: 61.592878
+      type: 'test'
+      ...
+    # Subtest: regex injection in search is escaped
+    ok 2 - regex injection in search is escaped
+      ---
+      duration_ms: 7.78095
+      type: 'test'
+      ...
+    1..2
+ok 7 - receiver browsing
+  ---
+  duration_ms: 69.532244
+  type: 'suite'
+  ...
+# Subtest: pickup requests, accept/reject, concurrency
+    # Subtest: rejects requests above receiver capacity or remaining quantity; accepts valid; blocks duplicate open request
+    ok 1 - rejects requests above receiver capacity or remaining quantity; accepts valid; blocks duplicate open request
+      ---
+      duration_ms: 66.156097
+      type: 'test'
+      ...
+    # Subtest: rejected receiver (r3) cannot request
+    ok 2 - rejected receiver (r3) cannot request
+      ---
+      duration_ms: 4.418961
+      type: 'test'
+      ...
+    # Subtest: only the owning donor can accept/reject; receivers cannot
+    ok 3 - only the owning donor can accept/reject; receivers cannot
+      ---
+      duration_ms: 7.786444
+      type: 'test'
+      ...
+    # Subtest: contact details hidden until accepted
+    ok 4 - contact details hidden until accepted
+      ---
+      duration_ms: 9.404553
+      type: 'test'
+      ...
+    # Subtest: donor accepts: quantity allocated, donation Accepted, contact details revealed, priority recalculated
+    ok 5 - donor accepts: quantity allocated, donation Accepted, contact details revealed, priority recalculated
+      ---
+      duration_ms: 82.701964
+      type: 'test'
+      ...
+    # Subtest: second receiver requests the remainder; donor rejects; request closes and donation stays open for others
+    ok 6 - second receiver requests the remainder; donor rejects; request closes and donation stays open for others
+      ---
+      duration_ms: 149.239205
+      type: 'test'
+      ...
+    # Subtest: CONCURRENCY: two requests that together exceed the remaining quantity - only one accept wins
+    ok 7 - CONCURRENCY: two requests that together exceed the remaining quantity - only one accept wins
+      ---
+      duration_ms: 188.055682
+      type: 'test'
+      ...
+    # Subtest: CONCURRENCY: 8 parallel accepts of the SAME request succeed exactly once
+    ok 8 - CONCURRENCY: 8 parallel accepts of the SAME request succeed exactly once
+      ---
+      duration_ms: 137.744006
+      type: 'test'
+      ...
+    1..8
+ok 8 - pickup requests, accept/reject, concurrency
+  ---
+  duration_ms: 645.954055
+  type: 'suite'
+  ...
+# Subtest: collection status flow
+    # Subtest: only the owning receiver can mark picked up; flow Accepted -> Picked Up -> Completed updates donation status
+    ok 1 - only the owning receiver can mark picked up; flow Accepted -> Picked Up -> Completed updates donation status
+      ---
+      duration_ms: 216.50553
+      type: 'test'
+      ...
+    # Subtest: cancelling an accepted request returns its quantity to the donation
+    ok 2 - cancelling an accepted request returns its quantity to the donation
+      ---
+      duration_ms: 81.98225
+      type: 'test'
+      ...
+    1..2
+ok 9 - collection status flow
+  ---
+  duration_ms: 298.629088
+  type: 'suite'
+  ...
+# Subtest: expiry handling
+    # Subtest: overdue donations become Expired, pending requests expire, priority says do not pick up, and no new requests allowed
+    ok 1 - overdue donations become Expired, pending requests expire, priority says do not pick up, and no new requests allowed
+      ---
+      duration_ms: 104.460114
+      type: 'test'
+      ...
+    # Subtest: expiry happens lazily on API reads too
+    ok 2 - expiry happens lazily on API reads too
+      ---
+      duration_ms: 31.099513
+      type: 'test'
+      ...
+    1..2
+ok 10 - expiry handling
+  ---
+  duration_ms: 135.740017
+  type: 'suite'
+  ...
+# Subtest: dynamic priority recalculation
+    # Subtest: priority changes when receiver capacity / verification changes
+    ok 1 - priority changes when receiver capacity / verification changes
+      ---
+      duration_ms: 3097.193332
+      type: 'test'
+      ...
+    # Subtest: no suitable receiver -> recommendation to find/notify eligible receivers
+    ok 2 - no suitable receiver -> recommendation to find/notify eligible receivers
+      ---
+      duration_ms: 35.714323
+      type: 'test'
+      ...
+    # Subtest: low-risk-style donation with ample time/receivers gets non-urgent priority with explanation
+    ok 3 - low-risk-style donation with ample time/receivers gets non-urgent priority with explanation
+      ---
+      duration_ms: 67.667317
+      type: 'test'
+      ...
+    # Subtest: food-safety hold overrides ML: perishable room-temp food prepared > 4h ago is never recommended for pickup
+    ok 4 - food-safety hold overrides ML: perishable room-temp food prepared > 4h ago is never recommended for pickup
+      ---
+      duration_ms: 28.66644
+      type: 'test'
+      ...
+    1..4
+ok 11 - dynamic priority recalculation
+  ---
+  duration_ms: 3229.517029
+  type: 'suite'
+  ...
+# Subtest: donor actions
+    # Subtest: donor edits an open donation (re-prediction) and cancels it; request closed and receiver notified
+    ok 1 - donor edits an open donation (re-prediction) and cancels it; request closed and receiver notified
+      ---
+      duration_ms: 165.240658
+      type: 'test'
+      ...
+    # Subtest: profile update and password change work
+    ok 2 - profile update and password change work
+      ---
+      duration_ms: 1146.155522
+      type: 'test'
+      ...
+    1..2
+ok 12 - donor actions
+  ---
+  duration_ms: 1311.69033
+  type: 'suite'
+  ...
+# Subtest: admin dashboard, analytics, moderation
+    # Subtest: stats, users, donations, high-risk, requests, analytics, engine config
+    ok 1 - stats, users, donations, high-risk, requests, analytics, engine config
+      ---
+      duration_ms: 105.362483
+      type: 'test'
+      ...
+    # Subtest: admin removes an invalid listing with a reason; cannot suspend admins
+    ok 2 - admin removes an invalid listing with a reason; cannot suspend admins
+      ---
+      duration_ms: 71.19502
+      type: 'test'
+      ...
+    1..2
+ok 13 - admin dashboard, analytics, moderation
+  ---
+  duration_ms: 176.718603
+  type: 'suite'
+  ...
+# Subtest: ML-service outage fallback
+    # Subtest: donation creation still works with labelled heuristic risk; expiry safety rules still apply
+    ok 1 - donation creation still works with labelled heuristic risk; expiry safety rules still apply
+      ---
+      duration_ms: 17.64556
+      type: 'test'
+      ...
+    1..1
+ok 14 - ML-service outage fallback
+  ---
+  duration_ms: 17.746595
+  type: 'suite'
+  ...
+1..14
+# tests 46
+# suites 14
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12517.316303

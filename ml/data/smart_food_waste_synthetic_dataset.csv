@@ -1,0 +1,1001 @@
+donation_id,donor_type,city,food_category,quantity_kg,time_remaining_hours,perishable,storage_condition,distance_km,receiver_capacity_kg,suitable_receiver_count,allergen_info,collection_status
+D0001,Caterer,Hyderabad,Vegetables,10.7,2.83,Yes,Room Temperature,4.8,119.5,4,None specified,Collected
+D0002,Supermarket,Hyderabad,Fruits,69.7,0.49,Yes,Room Temperature,18.54,128.2,0,None specified,Uncollected
+D0003,Hostel,Hyderabad,Bread,127.3,9.96,Yes,Refrigerated,17.43,18.8,1,Contains gluten,Collected
+D0004,Supermarket,Hyderabad,Cooked Meals,15.7,4.55,Yes,Room Temperature,10.24,57.0,3,May contain dairy/gluten,Collected
+D0005,Supermarket,Hyderabad,Vegetables,3.1,4.41,No,Refrigerated,1.7,208.4,4,None specified,Collected
+D0006,Hotel,Hyderabad,Rice,187.5,3.8,Yes,Refrigerated,14.43,209.4,5,None specified,Collected
+D0007,Hostel,Hyderabad,Biryani,164.7,11.71,Yes,Room Temperature,12.66,80.2,3,May contain dairy,Collected
+D0008,Hostel,Karimnagar,Bakery,162.2,2.25,Yes,Frozen,19.43,220.0,4,Contains gluten/egg,Uncollected
+D0009,Hostel,Hyderabad,Vegetables,177.1,10.8,No,Room Temperature,11.4,195.2,3,None specified,Collected
+D0010,Supermarket,Warangal,Biryani,140.6,9.38,No,Room Temperature,7.06,110.3,1,May contain dairy,Uncollected
+D0011,Caterer,Warangal,Dairy,22.7,1.15,No,Refrigerated,10.62,189.6,3,Contains milk,Collected
+D0012,Hostel,Karimnagar,Bread,81.0,11.84,Yes,Refrigerated,19.6,240.7,0,Contains gluten,Collected
+D0013,Household,Hyderabad,Packaged Food,145.2,3.44,Yes,Room Temperature,14.08,120.2,3,Check package label,Collected
+D0014,Supermarket,Hyderabad,Fruits,57.5,1.41,Yes,Refrigerated,13.6,67.2,4,None specified,Collected
+D0015,Hotel,Karimnagar,Biryani,138.1,9.99,Yes,Room Temperature,5.19,236.0,5,May contain dairy,Collected
+D0016,Caterer,Karimnagar,Rice,6.9,8.55,Yes,Room Temperature,15.0,154.9,5,None specified,Uncollected
+D0017,Household,Secunderabad,Rice,62.6,7.5,Yes,Refrigerated,15.13,35.3,2,None specified,Collected
+D0018,Household,Hyderabad,Biryani,110.7,2.08,Yes,Room Temperature,6.69,147.4,3,May contain dairy,Uncollected
+D0019,Hotel,Hyderabad,Rice,127.2,5.87,Yes,Room Temperature,9.93,130.1,5,None specified,Collected
+D0020,Caterer,Hanamkonda,Bread,116.3,9.42,Yes,Refrigerated,6.24,215.3,3,Contains gluten,Collected
+D0021,Supermarket,Karimnagar,Rice,140.2,3.82,No,Frozen,5.54,137.4,5,None specified,Collected
+D0022,Restaurant,Hanamkonda,Packaged Food,3.2,3.91,Yes,Room Temperature,1.0,71.3,3,Check package label,Collected
+D0023,Caterer,Hanamkonda,Rice,22.0,0.29,No,Refrigerated,6.06,172.2,4,None specified,Uncollected
+D0024,Hotel,Hyderabad,Packaged Food,174.1,2.3,No,Refrigerated,11.3,140.2,3,Check package label,Collected
+D0025,Household,Secunderabad,Vegetables,137.0,10.54,No,Frozen,0.53,65.9,4,None specified,Collected
+D0026,Supermarket,Hyderabad,Cooked Meals,24.4,5.44,No,Refrigerated,6.02,147.7,4,May contain dairy/gluten,Collected
+D0027,Caterer,Hyderabad,Bread,168.7,11.81,Yes,Room Temperature,17.69,207.2,2,Contains gluten,Uncollected
+D0028,Restaurant,Warangal,Cooked Meals,50.0,4.9,Yes,Room Temperature,12.08,16.9,5,May contain dairy/gluten,Collected
+D0029,Restaurant,Warangal,Vegetables,96.7,8.65,Yes,Room Temperature,12.35,161.4,0,None specified,Collected
+D0030,Hostel,Hyderabad,Bread,30.7,3.56,Yes,Refrigerated,8.37,93.9,4,Contains gluten,Collected
+D0031,Hostel,Hyderabad,Biryani,142.6,4.52,Yes,Refrigerated,13.69,80.2,5,May contain dairy,Collected
+D0032,Hotel,Hanamkonda,Biryani,134.0,2.49,Yes,Refrigerated,4.2,104.2,1,May contain dairy,Collected
+D0033,Caterer,Hyderabad,Packaged Food,43.8,4.33,Yes,Frozen,16.47,92.1,3,Check package label,Uncollected
+D0034,Caterer,Hanamkonda,Vegetables,173.0,6.68,Yes,Room Temperature,2.78,209.7,1,None specified,Collected
+D0035,Household,Hyderabad,Packaged Food,81.5,11.9,No,Room Temperature,13.29,76.0,3,Check package label,Collected
+D0036,Household,Warangal,Fruits,59.9,8.05,Yes,Room Temperature,7.15,186.0,2,None specified,Collected
+D0037,Household,Warangal,Rice,32.2,2.59,Yes,Room Temperature,15.08,32.6,4,None specified,Collected
+D0038,Hostel,Hyderabad,Bakery,54.7,0.78,Yes,Room Temperature,11.22,238.3,0,Contains gluten/egg,Collected
+D0039,Caterer,Hyderabad,Fruits,6.4,1.73,No,Room Temperature,9.32,159.4,4,None specified,Uncollected
+D0040,Caterer,Hyderabad,Rice,117.5,6.86,No,Refrigerated,3.8,179.6,3,None specified,Collected
+D0041,Restaurant,Hyderabad,Bread,168.8,9.24,Yes,Refrigerated,12.92,81.5,0,Contains gluten,Uncollected
+D0042,Hostel,Karimnagar,Packaged Food,110.7,11.3,Yes,Refrigerated,19.51,108.9,4,Check package label,Uncollected
+D0043,Supermarket,Hyderabad,Bread,45.4,0.44,Yes,Refrigerated,16.6,63.7,0,Contains gluten,Collected
+D0044,Hostel,Secunderabad,Bread,8.7,6.39,Yes,Room Temperature,1.67,233.8,3,Contains gluten,Collected
+D0045,Supermarket,Hyderabad,Rice,44.5,5.78,Yes,Refrigerated,7.84,127.1,2,None specified,Collected
+D0046,Restaurant,Hanamkonda,Vegetables,84.4,7.96,No,Refrigerated,18.55,161.3,2,None specified,Collected
+D0047,Hotel,Secunderabad,Rice,152.4,6.83,Yes,Refrigerated,10.31,186.2,4,None specified,Collected
+D0048,Caterer,Hanamkonda,Dairy,39.2,8.32,Yes,Room Temperature,13.41,99.1,1,Contains milk,Collected
+D0049,Restaurant,Warangal,Biryani,144.5,7.98,Yes,Room Temperature,18.3,182.8,3,May contain dairy,Collected
+D0050,Caterer,Warangal,Biryani,173.7,1.62,Yes,Room Temperature,17.54,172.2,4,May contain dairy,Uncollected
+D0051,Household,Hyderabad,Fruits,91.9,9.65,No,Refrigerated,10.29,179.4,4,None specified,Collected
+D0052,Hotel,Karimnagar,Biryani,164.6,1.7,Yes,Refrigerated,9.03,127.4,2,May contain dairy,Uncollected
+D0053,Hotel,Secunderabad,Rice,111.8,8.46,Yes,Refrigerated,7.12,101.9,0,None specified,Collected
+D0054,Restaurant,Karimnagar,Packaged Food,128.1,5.14,Yes,Room Temperature,14.52,63.3,3,Check package label,Collected
+D0055,Hotel,Hyderabad,Rice,106.2,6.29,Yes,Refrigerated,6.1,207.9,0,None specified,Collected
+D0056,Supermarket,Secunderabad,Rice,93.7,10.86,No,Frozen,5.37,156.0,5,None specified,Collected
+D0057,Hotel,Karimnagar,Bakery,48.5,10.71,Yes,Room Temperature,7.45,116.6,5,Contains gluten/egg,Collected
+D0058,Caterer,Hyderabad,Packaged Food,62.0,9.86,Yes,Room Temperature,3.96,236.6,3,Check package label,Collected
+D0059,Caterer,Hyderabad,Dairy,59.4,6.24,Yes,Frozen,14.05,21.5,1,Contains milk,Collected
+D0060,Caterer,Secunderabad,Biryani,113.5,8.9,Yes,Room Temperature,12.52,214.0,5,May contain dairy,Collected
+D0061,Caterer,Hanamkonda,Packaged Food,25.8,6.28,Yes,Frozen,9.92,249.4,2,Check package label,Collected
+D0062,Supermarket,Secunderabad,Biryani,183.5,10.47,Yes,Frozen,8.11,222.9,1,May contain dairy,Collected
+D0063,Hostel,Hyderabad,Fruits,144.7,4.98,Yes,Refrigerated,18.23,204.5,4,None specified,Collected
+D0064,Household,Secunderabad,Packaged Food,81.5,11.65,Yes,Refrigerated,1.07,99.8,5,Check package label,Collected
+D0065,Restaurant,Hyderabad,Biryani,33.4,11.2,Yes,Refrigerated,15.5,65.5,2,May contain dairy,Collected
+D0066,Caterer,Hyderabad,Dairy,176.6,8.96,Yes,Refrigerated,18.09,186.4,4,Contains milk,Collected
+D0067,Hotel,Hyderabad,Cooked Meals,165.1,3.53,Yes,Room Temperature,9.2,83.1,1,May contain dairy/gluten,Collected
+D0068,Caterer,Secunderabad,Bread,144.9,1.8,Yes,Room Temperature,11.24,52.2,3,Contains gluten,Uncollected
+D0069,Hotel,Hanamkonda,Bread,55.8,10.29,Yes,Room Temperature,18.92,198.8,4,Contains gluten,Collected
+D0070,Household,Warangal,Dairy,81.7,2.19,Yes,Refrigerated,4.64,85.0,0,Contains milk,Collected
+D0071,Household,Hyderabad,Bakery,22.3,10.29,No,Room Temperature,10.64,229.5,3,Contains gluten/egg,Collected
+D0072,Household,Karimnagar,Cooked Meals,39.4,6.02,Yes,Room Temperature,9.76,211.8,3,May contain dairy/gluten,Collected
+D0073,Hotel,Hyderabad,Fruits,157.0,5.03,Yes,Room Temperature,5.54,213.4,1,None specified,Collected
+D0074,Caterer,Secunderabad,Dairy,143.6,10.86,Yes,Refrigerated,16.46,195.2,1,Contains milk,Collected
+D0075,Household,Warangal,Bread,119.5,7.35,Yes,Frozen,18.04,221.4,2,Contains gluten,Collected
+D0076,Supermarket,Hyderabad,Bread,179.4,7.03,Yes,Frozen,15.75,203.4,2,Contains gluten,Collected
+D0077,Hotel,Warangal,Bread,117.5,6.82,Yes,Room Temperature,4.31,154.6,0,Contains gluten,Collected
+D0078,Hotel,Hyderabad,Vegetables,94.5,4.61,No,Refrigerated,2.19,81.0,3,None specified,Collected
+D0079,Caterer,Secunderabad,Dairy,69.4,9.48,Yes,Refrigerated,12.31,223.2,0,Contains milk,Collected
+D0080,Hotel,Warangal,Rice,188.2,3.22,Yes,Refrigerated,1.61,211.7,0,None specified,Uncollected
+D0081,Hotel,Hyderabad,Fruits,18.4,11.28,Yes,Refrigerated,13.62,123.5,1,None specified,Collected
+D0082,Household,Karimnagar,Bread,186.3,10.75,Yes,Room Temperature,10.84,19.4,0,Contains gluten,Collected
+D0083,Caterer,Hyderabad,Biryani,165.7,4.22,Yes,Frozen,13.42,163.3,0,May contain dairy,Uncollected
+D0084,Household,Warangal,Dairy,27.7,8.82,Yes,Room Temperature,12.01,22.1,4,Contains milk,Uncollected
+D0085,Household,Karimnagar,Vegetables,113.9,6.99,Yes,Room Temperature,8.74,232.3,2,None specified,Collected
+D0086,Caterer,Hanamkonda,Dairy,173.6,4.22,Yes,Refrigerated,4.42,240.8,2,Contains milk,Collected
+D0087,Restaurant,Hyderabad,Fruits,115.2,11.87,Yes,Room Temperature,6.46,55.5,3,None specified,Collected
+D0088,Household,Karimnagar,Vegetables,181.6,0.55,No,Room Temperature,10.73,172.3,2,None specified,Collected
+D0089,Supermarket,Hanamkonda,Fruits,188.7,3.22,Yes,Refrigerated,13.21,32.1,5,None specified,Uncollected
+D0090,Supermarket,Hyderabad,Dairy,85.6,6.36,Yes,Room Temperature,15.7,185.1,3,Contains milk,Uncollected
+D0091,Hotel,Hyderabad,Rice,76.7,6.38,Yes,Refrigerated,15.46,93.3,4,None specified,Collected
+D0092,Supermarket,Secunderabad,Fruits,187.4,7.17,Yes,Refrigerated,19.47,173.5,2,None specified,Collected
+D0093,Hotel,Hanamkonda,Vegetables,135.7,9.08,Yes,Refrigerated,6.07,99.5,4,None specified,Collected
+D0094,Restaurant,Warangal,Vegetables,25.0,7.58,Yes,Refrigerated,1.89,44.9,2,None specified,Collected
+D0095,Caterer,Karimnagar,Fruits,10.4,7.3,Yes,Refrigerated,7.24,107.5,2,None specified,Uncollected
+D0096,Caterer,Secunderabad,Dairy,113.8,0.88,Yes,Refrigerated,14.99,37.0,4,Contains milk,Uncollected
+D0097,Caterer,Hyderabad,Bakery,186.2,4.67,Yes,Refrigerated,9.04,148.5,0,Contains gluten/egg,Collected
+D0098,Supermarket,Hyderabad,Dairy,169.2,2.98,Yes,Refrigerated,16.45,19.8,0,Contains milk,Collected
+D0099,Restaurant,Hyderabad,Fruits,135.8,3.37,Yes,Refrigerated,11.21,136.6,0,None specified,Collected
+D0100,Supermarket,Secunderabad,Cooked Meals,29.5,6.76,Yes,Refrigerated,18.63,222.7,5,May contain dairy/gluten,Collected
+D0101,Supermarket,Hyderabad,Fruits,52.3,2.59,Yes,Room Temperature,18.98,211.1,0,None specified,Uncollected
+D0102,Restaurant,Hanamkonda,Rice,175.4,3.7,Yes,Room Temperature,1.85,221.9,2,None specified,Collected
+D0103,Restaurant,Secunderabad,Fruits,38.2,3.04,Yes,Frozen,9.4,231.3,1,None specified,Collected
+D0104,Restaurant,Karimnagar,Fruits,57.1,11.39,Yes,Room Temperature,12.39,35.1,4,None specified,Collected
+D0105,Restaurant,Hyderabad,Rice,27.7,11.35,Yes,Room Temperature,5.49,40.9,1,None specified,Uncollected
+D0106,Caterer,Secunderabad,Fruits,135.9,7.42,Yes,Refrigerated,8.44,143.7,5,None specified,Collected
+D0107,Hostel,Hyderabad,Bread,188.9,11.11,Yes,Room Temperature,13.71,224.6,1,Contains gluten,Uncollected
+D0108,Hostel,Secunderabad,Cooked Meals,55.3,9.48,Yes,Room Temperature,4.92,243.8,3,May contain dairy/gluten,Uncollected
+D0109,Restaurant,Hyderabad,Biryani,96.1,7.18,Yes,Frozen,12.24,21.1,0,May contain dairy,Uncollected
+D0110,Hostel,Hyderabad,Cooked Meals,127.6,0.33,Yes,Refrigerated,14.1,95.4,5,May contain dairy/gluten,Collected
+D0111,Hostel,Secunderabad,Fruits,199.9,9.33,Yes,Room Temperature,2.26,61.1,2,None specified,Collected
+D0112,Restaurant,Hyderabad,Bread,22.8,8.5,Yes,Frozen,10.2,191.4,0,Contains gluten,Collected
+D0113,Hostel,Hyderabad,Dairy,100.7,7.48,Yes,Frozen,5.63,163.6,0,Contains milk,Collected
+D0114,Supermarket,Secunderabad,Fruits,78.3,9.18,Yes,Room Temperature,14.63,38.8,1,None specified,Collected
+D0115,Hotel,Secunderabad,Bread,173.4,6.28,Yes,Room Temperature,4.2,126.0,3,Contains gluten,Collected
+D0116,Hotel,Hanamkonda,Rice,96.2,8.52,Yes,Refrigerated,17.9,174.5,0,None specified,Collected
+D0117,Restaurant,Hanamkonda,Bread,24.0,11.24,No,Refrigerated,8.9,197.0,4,Contains gluten,Collected
+D0118,Caterer,Warangal,Rice,127.6,4.67,No,Refrigerated,4.36,14.8,4,None specified,Collected
+D0119,Restaurant,Hyderabad,Bakery,154.6,8.57,Yes,Refrigerated,9.04,223.7,0,Contains gluten/egg,Collected
+D0120,Caterer,Hyderabad,Biryani,2.6,5.84,Yes,Refrigerated,8.47,146.6,1,May contain dairy,Collected
+D0121,Hotel,Hyderabad,Packaged Food,172.1,8.17,Yes,Room Temperature,8.86,204.9,1,Check package label,Uncollected
+D0122,Restaurant,Karimnagar,Bread,38.8,9.21,Yes,Refrigerated,11.92,203.9,2,Contains gluten,Uncollected
+D0123,Household,Hanamkonda,Vegetables,111.3,0.78,No,Room Temperature,10.66,55.6,5,None specified,Collected
+D0124,Supermarket,Warangal,Fruits,84.3,7.85,Yes,Refrigerated,3.42,36.4,5,None specified,Uncollected
+D0125,Hostel,Warangal,Cooked Meals,144.5,2.91,Yes,Refrigerated,1.78,183.1,5,May contain dairy/gluten,Collected
+D0126,Caterer,Karimnagar,Packaged Food,75.5,8.12,Yes,Room Temperature,14.72,47.5,3,Check package label,Collected
+D0127,Household,Hyderabad,Cooked Meals,174.2,5.75,Yes,Refrigerated,11.41,214.0,1,May contain dairy/gluten,Collected
+D0128,Hostel,Hanamkonda,Bakery,146.6,9.34,Yes,Room Temperature,7.5,184.3,2,Contains gluten/egg,Collected
+D0129,Hostel,Warangal,Packaged Food,130.2,1.7,Yes,Room Temperature,16.26,212.0,4,Check package label,Collected
+D0130,Restaurant,Hanamkonda,Packaged Food,159.7,7.61,No,Refrigerated,8.07,81.8,5,Check package label,Collected
+D0131,Hostel,Hyderabad,Cooked Meals,151.3,3.52,Yes,Room Temperature,16.02,86.0,4,May contain dairy/gluten,Collected
+D0132,Supermarket,Karimnagar,Rice,9.1,10.27,No,Refrigerated,6.46,171.1,4,None specified,Collected
+D0133,Household,Karimnagar,Cooked Meals,80.2,11.16,Yes,Room Temperature,1.92,17.5,0,May contain dairy/gluten,Collected
+D0134,Hostel,Hanamkonda,Rice,186.3,11.96,Yes,Refrigerated,18.69,184.4,3,None specified,Uncollected
+D0135,Restaurant,Hanamkonda,Bakery,26.9,9.6,Yes,Refrigerated,8.19,210.6,2,Contains gluten/egg,Collected
+D0136,Supermarket,Karimnagar,Fruits,147.9,9.11,Yes,Refrigerated,15.96,109.6,3,None specified,Collected
+D0137,Hotel,Secunderabad,Dairy,195.0,2.78,Yes,Room Temperature,5.94,193.6,0,Contains milk,Collected
+D0138,Household,Hyderabad,Rice,12.3,4.2,Yes,Frozen,13.1,51.9,2,None specified,Uncollected
+D0139,Hostel,Hanamkonda,Bakery,137.1,5.72,No,Room Temperature,17.53,87.3,2,Contains gluten/egg,Uncollected
+D0140,Restaurant,Hanamkonda,Vegetables,94.7,9.34,Yes,Room Temperature,1.31,243.8,1,None specified,Collected
+D0141,Hotel,Warangal,Bakery,116.7,11.0,No,Room Temperature,16.7,246.7,3,Contains gluten/egg,Collected
+D0142,Hotel,Secunderabad,Cooked Meals,18.9,2.47,Yes,Room Temperature,11.64,133.0,3,May contain dairy/gluten,Collected
+D0143,Caterer,Karimnagar,Cooked Meals,10.5,11.09,Yes,Frozen,12.35,234.2,1,May contain dairy/gluten,Uncollected
+D0144,Supermarket,Karimnagar,Dairy,134.0,8.42,No,Room Temperature,10.7,135.5,4,Contains milk,Uncollected
+D0145,Hostel,Warangal,Bakery,165.0,7.43,Yes,Refrigerated,17.55,80.0,0,Contains gluten/egg,Uncollected
+D0146,Restaurant,Hyderabad,Biryani,156.8,2.6,Yes,Refrigerated,1.35,74.1,3,May contain dairy,Collected
+D0147,Caterer,Karimnagar,Fruits,109.7,0.9,Yes,Room Temperature,5.59,233.1,1,None specified,Collected
+D0148,Supermarket,Secunderabad,Cooked Meals,21.8,6.93,Yes,Refrigerated,17.58,51.4,2,May contain dairy/gluten,Uncollected
+D0149,Caterer,Hyderabad,Dairy,138.2,7.91,Yes,Room Temperature,15.17,149.1,5,Contains milk,Collected
+D0150,Household,Karimnagar,Fruits,49.9,2.73,Yes,Room Temperature,0.84,143.3,1,None specified,Collected
+D0151,Supermarket,Karimnagar,Bakery,182.4,6.79,Yes,Room Temperature,10.58,187.5,5,Contains gluten/egg,Collected
+D0152,Supermarket,Warangal,Bakery,168.0,10.31,Yes,Frozen,10.83,129.8,4,Contains gluten/egg,Uncollected
+D0153,Hostel,Hanamkonda,Packaged Food,142.5,10.06,Yes,Frozen,8.32,75.3,0,Check package label,Collected
+D0154,Supermarket,Hyderabad,Dairy,189.9,11.15,Yes,Room Temperature,6.3,50.7,5,Contains milk,Collected
+D0155,Caterer,Hyderabad,Cooked Meals,8.2,4.55,Yes,Room Temperature,13.79,159.0,4,May contain dairy/gluten,Collected
+D0156,Supermarket,Hyderabad,Biryani,147.8,3.99,Yes,Refrigerated,4.55,182.6,5,May contain dairy,Collected
+D0157,Hostel,Secunderabad,Bakery,67.4,9.06,Yes,Room Temperature,16.08,146.7,2,Contains gluten/egg,Collected
+D0158,Hostel,Hyderabad,Biryani,181.4,5.32,Yes,Refrigerated,16.16,187.2,2,May contain dairy,Collected
+D0159,Household,Hyderabad,Bakery,54.8,1.28,Yes,Refrigerated,8.6,44.0,2,Contains gluten/egg,Collected
+D0160,Caterer,Hyderabad,Cooked Meals,145.5,3.57,Yes,Room Temperature,6.03,221.8,2,May contain dairy/gluten,Uncollected
+D0161,Hotel,Warangal,Fruits,175.8,5.17,Yes,Refrigerated,6.04,149.8,1,None specified,Uncollected
+D0162,Hotel,Karimnagar,Bread,10.2,3.69,Yes,Room Temperature,9.9,40.4,2,Contains gluten,Uncollected
+D0163,Supermarket,Hyderabad,Fruits,80.7,4.15,Yes,Frozen,14.53,120.9,2,None specified,Collected
+D0164,Household,Hyderabad,Bakery,152.9,3.7,Yes,Frozen,7.5,212.8,1,Contains gluten/egg,Uncollected
+D0165,Restaurant,Secunderabad,Bread,92.1,0.74,Yes,Room Temperature,12.4,225.4,2,Contains gluten,Collected
+D0166,Supermarket,Warangal,Bread,54.9,7.74,Yes,Room Temperature,7.96,73.5,4,Contains gluten,Collected
+D0167,Household,Hyderabad,Biryani,45.5,7.27,Yes,Frozen,6.44,180.7,4,May contain dairy,Collected
+D0168,Caterer,Warangal,Dairy,28.0,7.93,Yes,Frozen,0.98,34.0,3,Contains milk,Collected
+D0169,Caterer,Hyderabad,Biryani,171.7,2.51,Yes,Room Temperature,0.58,18.1,4,May contain dairy,Collected
+D0170,Caterer,Hyderabad,Biryani,115.9,3.72,Yes,Refrigerated,4.93,144.5,0,May contain dairy,Collected
+D0171,Caterer,Warangal,Fruits,17.1,7.53,Yes,Room Temperature,8.42,176.8,0,None specified,Collected
+D0172,Caterer,Warangal,Fruits,77.8,7.3,No,Room Temperature,17.1,201.0,0,None specified,Collected
+D0173,Household,Karimnagar,Vegetables,74.8,6.2,Yes,Refrigerated,16.07,91.7,1,None specified,Collected
+D0174,Household,Hyderabad,Bakery,38.0,4.37,Yes,Room Temperature,5.71,11.6,4,Contains gluten/egg,Collected
+D0175,Hostel,Hanamkonda,Vegetables,88.2,10.98,No,Frozen,5.27,125.1,0,None specified,Collected
+D0176,Hotel,Hanamkonda,Cooked Meals,67.8,4.24,Yes,Room Temperature,4.93,13.8,3,May contain dairy/gluten,Collected
+D0177,Caterer,Hyderabad,Bakery,69.7,5.6,Yes,Refrigerated,7.12,32.1,1,Contains gluten/egg,Collected
+D0178,Restaurant,Hanamkonda,Bakery,148.3,8.22,Yes,Room Temperature,10.21,88.4,3,Contains gluten/egg,Collected
+D0179,Household,Hyderabad,Packaged Food,46.2,6.63,Yes,Refrigerated,9.05,114.9,4,Check package label,Collected
+D0180,Restaurant,Karimnagar,Packaged Food,129.1,4.33,Yes,Refrigerated,4.76,77.1,2,Check package label,Collected
+D0181,Restaurant,Hyderabad,Rice,115.0,5.37,No,Room Temperature,3.04,149.6,3,None specified,Uncollected
+D0182,Restaurant,Warangal,Rice,114.5,9.59,Yes,Refrigerated,0.75,23.3,2,None specified,Uncollected
+D0183,Hostel,Hyderabad,Biryani,133.3,3.52,Yes,Room Temperature,3.5,44.7,1,May contain dairy,Uncollected
+D0184,Household,Karimnagar,Cooked Meals,110.6,1.92,Yes,Room Temperature,14.25,176.9,3,May contain dairy/gluten,Collected
+D0185,Restaurant,Warangal,Bread,176.1,3.93,Yes,Refrigerated,5.25,44.1,3,Contains gluten,Collected
+D0186,Caterer,Hanamkonda,Bread,135.8,10.23,Yes,Room Temperature,9.64,163.5,5,Contains gluten,Uncollected
+D0187,Supermarket,Hyderabad,Packaged Food,110.3,1.3,Yes,Refrigerated,12.03,23.1,1,Check package label,Collected
+D0188,Restaurant,Secunderabad,Packaged Food,166.3,11.9,Yes,Refrigerated,17.79,107.8,1,Check package label,Collected
+D0189,Hostel,Hyderabad,Packaged Food,122.0,6.61,Yes,Refrigerated,17.83,52.6,0,Check package label,Collected
+D0190,Household,Karimnagar,Dairy,59.6,11.82,Yes,Room Temperature,15.04,36.3,4,Contains milk,Collected
+D0191,Hostel,Hyderabad,Rice,43.0,11.28,No,Room Temperature,1.19,146.1,3,None specified,Uncollected
+D0192,Restaurant,Hyderabad,Fruits,32.2,5.57,Yes,Room Temperature,11.71,232.8,3,None specified,Collected
+D0193,Household,Hyderabad,Bread,180.1,2.58,Yes,Refrigerated,15.84,23.1,1,Contains gluten,Uncollected
+D0194,Supermarket,Warangal,Bakery,142.6,2.19,No,Refrigerated,0.84,111.2,1,Contains gluten/egg,Collected
+D0195,Restaurant,Hanamkonda,Rice,187.6,3.07,Yes,Refrigerated,11.22,179.8,4,None specified,Collected
+D0196,Hostel,Hyderabad,Vegetables,121.5,8.59,No,Room Temperature,17.23,121.0,1,None specified,Collected
+D0197,Hotel,Secunderabad,Fruits,95.7,3.46,Yes,Room Temperature,9.74,203.6,2,None specified,Collected
+D0198,Caterer,Warangal,Rice,13.8,4.26,No,Room Temperature,0.58,53.1,2,None specified,Collected
+D0199,Hostel,Warangal,Cooked Meals,135.0,5.52,Yes,Room Temperature,0.71,240.3,5,May contain dairy/gluten,Collected
+D0200,Household,Warangal,Bakery,117.3,10.98,Yes,Room Temperature,8.62,102.4,2,Contains gluten/egg,Collected
+D0201,Restaurant,Warangal,Rice,198.1,2.48,Yes,Room Temperature,3.52,92.0,2,None specified,Collected
+D0202,Caterer,Hanamkonda,Dairy,49.4,0.31,Yes,Room Temperature,13.46,219.9,4,Contains milk,Collected
+D0203,Restaurant,Hyderabad,Packaged Food,107.1,0.96,Yes,Room Temperature,14.32,145.3,3,Check package label,Collected
+D0204,Household,Hyderabad,Packaged Food,130.9,10.88,Yes,Room Temperature,3.97,133.9,2,Check package label,Collected
+D0205,Restaurant,Karimnagar,Bakery,129.6,7.86,Yes,Room Temperature,17.83,184.5,5,Contains gluten/egg,Uncollected
+D0206,Hotel,Karimnagar,Packaged Food,113.1,3.46,No,Room Temperature,9.12,149.2,1,Check package label,Uncollected
+D0207,Caterer,Hyderabad,Rice,155.8,2.33,No,Room Temperature,3.29,49.0,2,None specified,Collected
+D0208,Caterer,Hyderabad,Vegetables,42.6,3.71,Yes,Refrigerated,15.4,171.8,5,None specified,Collected
+D0209,Household,Hanamkonda,Bread,145.7,1.6,Yes,Room Temperature,15.9,42.0,4,Contains gluten,Uncollected
+D0210,Hotel,Warangal,Bread,124.7,11.31,Yes,Room Temperature,12.97,203.4,1,Contains gluten,Collected
+D0211,Hostel,Hyderabad,Fruits,179.4,9.46,No,Room Temperature,17.14,247.5,5,None specified,Collected
+D0212,Restaurant,Hyderabad,Biryani,169.7,5.68,Yes,Room Temperature,14.88,100.6,2,May contain dairy,Uncollected
+D0213,Supermarket,Secunderabad,Cooked Meals,64.4,10.41,Yes,Room Temperature,17.7,116.7,3,May contain dairy/gluten,Collected
+D0214,Restaurant,Hanamkonda,Bakery,56.7,3.18,Yes,Room Temperature,8.96,21.1,1,Contains gluten/egg,Uncollected
+D0215,Restaurant,Hyderabad,Fruits,196.4,8.68,Yes,Refrigerated,15.08,13.3,1,None specified,Collected
+D0216,Hostel,Hyderabad,Biryani,106.4,10.31,Yes,Room Temperature,20.0,231.1,3,May contain dairy,Collected
+D0217,Restaurant,Hyderabad,Dairy,181.5,4.44,Yes,Room Temperature,14.64,40.9,1,Contains milk,Collected
+D0218,Hotel,Hanamkonda,Dairy,34.4,9.15,Yes,Refrigerated,2.73,117.0,2,Contains milk,Collected
+D0219,Hotel,Hyderabad,Cooked Meals,129.3,3.72,Yes,Room Temperature,10.61,205.7,1,May contain dairy/gluten,Collected
+D0220,Caterer,Hyderabad,Packaged Food,162.4,3.76,No,Room Temperature,11.95,223.4,2,Check package label,Collected
+D0221,Household,Secunderabad,Rice,189.6,1.51,No,Refrigerated,3.9,134.7,3,None specified,Collected
+D0222,Supermarket,Hyderabad,Fruits,68.8,5.42,Yes,Refrigerated,19.28,145.6,0,None specified,Collected
+D0223,Restaurant,Hanamkonda,Fruits,145.5,8.82,Yes,Room Temperature,3.92,170.7,3,None specified,Collected
+D0224,Restaurant,Hyderabad,Bakery,108.7,11.3,Yes,Room Temperature,3.96,240.7,2,Contains gluten/egg,Collected
+D0225,Hostel,Hyderabad,Bakery,14.0,7.34,Yes,Room Temperature,18.35,154.6,4,Contains gluten/egg,Collected
+D0226,Household,Hyderabad,Dairy,138.6,10.39,Yes,Room Temperature,9.57,144.3,3,Contains milk,Collected
+D0227,Hotel,Secunderabad,Dairy,138.6,9.91,Yes,Refrigerated,1.73,13.5,4,Contains milk,Collected
+D0228,Supermarket,Karimnagar,Vegetables,186.3,2.29,Yes,Room Temperature,12.16,29.4,4,None specified,Collected
+D0229,Caterer,Secunderabad,Vegetables,100.5,5.96,Yes,Room Temperature,12.24,148.5,2,None specified,Collected
+D0230,Hotel,Hyderabad,Packaged Food,47.6,1.62,Yes,Frozen,1.76,234.7,2,Check package label,Collected
+D0231,Household,Hanamkonda,Vegetables,10.8,8.27,No,Frozen,19.46,218.0,0,None specified,Uncollected
+D0232,Caterer,Hyderabad,Rice,84.3,11.41,No,Room Temperature,11.11,245.8,5,None specified,Collected
+D0233,Hostel,Hyderabad,Rice,61.8,1.86,Yes,Refrigerated,11.42,136.7,1,None specified,Collected
+D0234,Hostel,Karimnagar,Fruits,152.7,8.87,Yes,Room Temperature,10.64,199.1,3,None specified,Uncollected
+D0235,Restaurant,Hyderabad,Bread,72.1,7.68,Yes,Refrigerated,12.41,211.7,2,Contains gluten,Collected
+D0236,Household,Hyderabad,Rice,189.9,7.11,Yes,Room Temperature,5.65,165.5,3,None specified,Collected
+D0237,Supermarket,Hyderabad,Biryani,192.5,4.83,Yes,Room Temperature,6.1,91.3,5,May contain dairy,Uncollected
+D0238,Caterer,Hyderabad,Dairy,124.9,4.42,Yes,Room Temperature,10.47,122.8,5,Contains milk,Collected
+D0239,Hotel,Hyderabad,Bakery,185.9,0.78,Yes,Room Temperature,16.23,215.9,4,Contains gluten/egg,Uncollected
+D0240,Household,Hanamkonda,Vegetables,152.6,2.81,Yes,Room Temperature,1.47,81.7,1,None specified,Collected
+D0241,Household,Warangal,Fruits,110.3,0.43,Yes,Refrigerated,12.27,231.7,0,None specified,Uncollected
+D0242,Hostel,Karimnagar,Cooked Meals,37.7,7.08,Yes,Refrigerated,16.23,65.2,3,May contain dairy/gluten,Uncollected
+D0243,Restaurant,Secunderabad,Bakery,92.8,1.49,Yes,Room Temperature,3.56,189.9,1,Contains gluten/egg,Collected
+D0244,Restaurant,Hyderabad,Biryani,113.1,10.51,Yes,Room Temperature,0.79,161.3,0,May contain dairy,Collected
+D0245,Caterer,Hyderabad,Vegetables,173.1,6.4,No,Room Temperature,6.6,189.9,3,None specified,Collected
+D0246,Hostel,Hyderabad,Biryani,97.3,8.47,Yes,Refrigerated,11.97,115.0,1,May contain dairy,Collected
+D0247,Household,Hanamkonda,Dairy,179.7,5.08,Yes,Frozen,3.2,233.8,2,Contains milk,Collected
+D0248,Supermarket,Hyderabad,Dairy,135.5,6.84,Yes,Frozen,8.81,161.8,3,Contains milk,Collected
+D0249,Hostel,Hanamkonda,Packaged Food,29.1,11.33,Yes,Refrigerated,11.27,79.2,1,Check package label,Collected
+D0250,Caterer,Warangal,Fruits,199.0,1.22,Yes,Room Temperature,12.18,163.2,5,None specified,Collected
+D0251,Caterer,Hanamkonda,Bakery,106.4,3.23,Yes,Room Temperature,5.85,78.8,0,Contains gluten/egg,Collected
+D0252,Hostel,Warangal,Bakery,79.6,9.41,Yes,Refrigerated,8.3,80.5,1,Contains gluten/egg,Collected
+D0253,Caterer,Hyderabad,Cooked Meals,132.5,1.41,Yes,Frozen,15.68,105.9,2,May contain dairy/gluten,Collected
+D0254,Hostel,Karimnagar,Fruits,23.6,1.14,Yes,Room Temperature,18.85,214.6,3,None specified,Uncollected
+D0255,Hotel,Secunderabad,Biryani,128.0,4.5,Yes,Room Temperature,17.31,130.1,3,May contain dairy,Collected
+D0256,Hostel,Hyderabad,Cooked Meals,100.7,1.33,Yes,Refrigerated,11.5,172.9,3,May contain dairy/gluten,Collected
+D0257,Hostel,Karimnagar,Bread,82.5,7.12,Yes,Room Temperature,8.5,104.1,2,Contains gluten,Collected
+D0258,Caterer,Warangal,Bakery,190.7,2.91,Yes,Room Temperature,6.99,73.3,0,Contains gluten/egg,Uncollected
+D0259,Caterer,Karimnagar,Biryani,105.5,10.77,Yes,Refrigerated,2.94,239.1,3,May contain dairy,Collected
+D0260,Restaurant,Secunderabad,Rice,45.4,9.46,No,Room Temperature,2.58,154.9,0,None specified,Uncollected
+D0261,Restaurant,Warangal,Packaged Food,92.9,8.47,No,Room Temperature,13.92,234.1,1,Check package label,Collected
+D0262,Hotel,Hyderabad,Fruits,184.0,7.5,Yes,Refrigerated,5.57,58.8,5,None specified,Uncollected
+D0263,Restaurant,Hyderabad,Dairy,36.9,10.4,Yes,Refrigerated,5.47,45.3,5,Contains milk,Collected
+D0264,Hostel,Warangal,Rice,44.4,2.87,No,Frozen,19.96,215.4,0,None specified,Collected
+D0265,Caterer,Hanamkonda,Packaged Food,4.6,10.51,No,Room Temperature,4.16,173.4,0,Check package label,Collected
+D0266,Restaurant,Hyderabad,Packaged Food,4.8,9.53,No,Room Temperature,3.39,54.8,5,Check package label,Collected
+D0267,Restaurant,Hyderabad,Bread,166.2,9.04,Yes,Refrigerated,2.42,74.6,3,Contains gluten,Collected
+D0268,Hotel,Secunderabad,Bread,147.0,6.84,Yes,Refrigerated,11.81,202.2,4,Contains gluten,Collected
+D0269,Household,Karimnagar,Vegetables,72.3,3.14,Yes,Room Temperature,12.74,118.9,4,None specified,Collected
+D0270,Hotel,Warangal,Vegetables,140.3,5.23,No,Refrigerated,7.62,170.9,2,None specified,Uncollected
+D0271,Hostel,Hyderabad,Cooked Meals,80.3,9.57,No,Room Temperature,10.94,86.4,5,May contain dairy/gluten,Collected
+D0272,Caterer,Hyderabad,Packaged Food,190.7,0.62,No,Room Temperature,15.87,101.5,5,Check package label,Collected
+D0273,Hotel,Hyderabad,Rice,193.5,9.44,Yes,Room Temperature,16.45,247.8,2,None specified,Collected
+D0274,Restaurant,Karimnagar,Fruits,79.8,3.07,Yes,Room Temperature,19.18,69.4,4,None specified,Collected
+D0275,Caterer,Hyderabad,Packaged Food,171.1,1.95,Yes,Room Temperature,16.57,131.5,1,Check package label,Collected
+D0276,Caterer,Hanamkonda,Bread,155.1,1.61,Yes,Refrigerated,11.51,212.7,3,Contains gluten,Uncollected
+D0277,Restaurant,Hyderabad,Biryani,63.4,0.57,Yes,Refrigerated,4.0,67.4,3,May contain dairy,Collected
+D0278,Hotel,Hanamkonda,Dairy,47.9,6.4,No,Frozen,2.45,109.7,1,Contains milk,Collected
+D0279,Restaurant,Hanamkonda,Vegetables,92.7,2.81,Yes,Room Temperature,1.56,157.6,1,None specified,Collected
+D0280,Household,Secunderabad,Bakery,156.7,11.88,No,Room Temperature,13.5,125.5,4,Contains gluten/egg,Collected
+D0281,Caterer,Hyderabad,Biryani,192.1,7.0,Yes,Room Temperature,16.25,120.3,2,May contain dairy,Collected
+D0282,Supermarket,Hyderabad,Fruits,153.2,1.87,Yes,Room Temperature,10.42,97.0,1,None specified,Collected
+D0283,Supermarket,Hyderabad,Bread,171.3,8.34,Yes,Refrigerated,1.57,150.8,2,Contains gluten,Collected
+D0284,Hostel,Karimnagar,Bread,121.4,10.8,Yes,Refrigerated,10.94,159.8,0,Contains gluten,Collected
+D0285,Restaurant,Karimnagar,Bread,167.4,9.01,Yes,Refrigerated,18.75,166.8,3,Contains gluten,Collected
+D0286,Restaurant,Hanamkonda,Bakery,157.3,1.15,Yes,Room Temperature,12.15,26.9,4,Contains gluten/egg,Collected
+D0287,Hostel,Hanamkonda,Vegetables,76.6,10.78,Yes,Room Temperature,16.28,161.4,3,None specified,Collected
+D0288,Hostel,Hanamkonda,Biryani,111.3,9.58,Yes,Room Temperature,16.1,238.8,4,May contain dairy,Uncollected
+D0289,Hostel,Hyderabad,Fruits,161.3,2.11,Yes,Room Temperature,18.68,139.8,0,None specified,Uncollected
+D0290,Caterer,Karimnagar,Vegetables,11.1,0.86,No,Refrigerated,15.52,181.7,3,None specified,Collected
+D0291,Household,Warangal,Fruits,162.0,6.8,Yes,Frozen,15.08,143.6,0,None specified,Uncollected
+D0292,Restaurant,Hyderabad,Vegetables,37.2,2.08,Yes,Room Temperature,5.07,215.1,4,None specified,Collected
+D0293,Caterer,Warangal,Bakery,103.9,10.06,Yes,Refrigerated,1.67,233.1,1,Contains gluten/egg,Collected
+D0294,Hostel,Hyderabad,Dairy,162.0,4.46,Yes,Refrigerated,10.59,54.2,3,Contains milk,Collected
+D0295,Restaurant,Hyderabad,Fruits,52.3,10.98,Yes,Room Temperature,2.93,114.8,0,None specified,Collected
+D0296,Caterer,Secunderabad,Vegetables,50.7,6.9,Yes,Refrigerated,19.26,104.2,5,None specified,Collected
+D0297,Household,Hyderabad,Bread,81.7,2.4,Yes,Room Temperature,6.15,107.3,3,Contains gluten,Collected
+D0298,Caterer,Hanamkonda,Packaged Food,179.1,1.89,Yes,Room Temperature,17.13,40.1,3,Check package label,Uncollected
+D0299,Household,Hyderabad,Bread,2.1,7.02,Yes,Refrigerated,8.06,205.3,3,Contains gluten,Collected
+D0300,Hostel,Hyderabad,Cooked Meals,180.5,9.2,Yes,Refrigerated,6.8,18.6,2,May contain dairy/gluten,Collected
+D0301,Household,Hyderabad,Dairy,32.5,9.43,Yes,Room Temperature,18.74,136.8,0,Contains milk,Collected
+D0302,Restaurant,Hyderabad,Dairy,198.0,3.49,Yes,Room Temperature,7.58,168.9,0,Contains milk,Uncollected
+D0303,Hostel,Secunderabad,Bread,191.1,2.65,Yes,Refrigerated,8.11,59.8,3,Contains gluten,Collected
+D0304,Restaurant,Hyderabad,Biryani,99.9,0.45,Yes,Refrigerated,2.57,227.4,1,May contain dairy,Collected
+D0305,Supermarket,Hanamkonda,Bakery,103.5,8.23,Yes,Refrigerated,13.57,211.3,3,Contains gluten/egg,Uncollected
+D0306,Hotel,Warangal,Fruits,97.3,1.15,Yes,Room Temperature,6.13,123.1,2,None specified,Collected
+D0307,Household,Hanamkonda,Dairy,127.8,5.19,Yes,Frozen,11.92,108.7,4,Contains milk,Uncollected
+D0308,Hotel,Karimnagar,Bread,20.0,7.32,Yes,Room Temperature,12.03,66.8,2,Contains gluten,Collected
+D0309,Hotel,Secunderabad,Bread,8.5,11.26,Yes,Refrigerated,14.52,185.2,1,Contains gluten,Collected
+D0310,Household,Hyderabad,Bakery,13.4,3.91,Yes,Room Temperature,15.03,41.6,3,Contains gluten/egg,Collected
+D0311,Hostel,Hyderabad,Bakery,90.0,3.18,Yes,Refrigerated,10.53,173.3,0,Contains gluten/egg,Collected
+D0312,Supermarket,Hyderabad,Rice,56.6,7.94,No,Room Temperature,6.95,212.2,5,None specified,Collected
+D0313,Restaurant,Hanamkonda,Rice,125.2,7.53,Yes,Room Temperature,16.83,64.8,3,None specified,Collected
+D0314,Caterer,Hyderabad,Biryani,198.5,4.15,Yes,Room Temperature,6.54,217.9,1,May contain dairy,Collected
+D0315,Restaurant,Warangal,Biryani,78.5,11.16,Yes,Room Temperature,10.4,18.0,0,May contain dairy,Collected
+D0316,Caterer,Hanamkonda,Cooked Meals,115.6,10.18,No,Refrigerated,8.32,229.1,2,May contain dairy/gluten,Collected
+D0317,Restaurant,Hyderabad,Biryani,84.3,2.88,Yes,Refrigerated,17.17,38.4,4,May contain dairy,Collected
+D0318,Household,Secunderabad,Vegetables,169.8,3.06,Yes,Frozen,8.92,165.0,4,None specified,Uncollected
+D0319,Supermarket,Hyderabad,Bakery,180.6,6.27,Yes,Room Temperature,8.03,70.0,3,Contains gluten/egg,Collected
+D0320,Caterer,Hyderabad,Vegetables,175.7,9.34,Yes,Refrigerated,13.95,210.8,2,None specified,Collected
+D0321,Hostel,Secunderabad,Fruits,194.9,0.77,Yes,Refrigerated,12.25,133.0,5,None specified,Collected
+D0322,Restaurant,Warangal,Bread,7.4,8.4,No,Room Temperature,2.59,42.5,5,Contains gluten,Uncollected
+D0323,Restaurant,Hanamkonda,Biryani,168.3,7.87,Yes,Room Temperature,10.41,147.0,1,May contain dairy,Collected
+D0324,Caterer,Warangal,Bread,150.9,2.97,Yes,Refrigerated,14.84,107.9,4,Contains gluten,Collected
+D0325,Hostel,Hyderabad,Dairy,47.3,8.26,Yes,Frozen,19.85,168.7,2,Contains milk,Collected
+D0326,Hostel,Secunderabad,Cooked Meals,191.4,11.3,Yes,Refrigerated,12.77,221.7,3,May contain dairy/gluten,Uncollected
+D0327,Household,Secunderabad,Dairy,31.3,0.8,Yes,Room Temperature,7.72,108.3,0,Contains milk,Uncollected
+D0328,Household,Hanamkonda,Cooked Meals,136.6,4.01,Yes,Refrigerated,4.91,79.6,3,May contain dairy/gluten,Collected
+D0329,Household,Hyderabad,Rice,46.5,5.4,No,Room Temperature,17.52,13.5,3,None specified,Collected
+D0330,Household,Hanamkonda,Bread,87.4,10.82,Yes,Refrigerated,16.38,148.0,2,Contains gluten,Collected
+D0331,Household,Hyderabad,Cooked Meals,144.4,11.56,Yes,Refrigerated,5.06,106.5,4,May contain dairy/gluten,Collected
+D0332,Household,Hyderabad,Packaged Food,113.5,5.47,Yes,Room Temperature,4.41,99.9,2,Check package label,Collected
+D0333,Supermarket,Karimnagar,Vegetables,86.6,9.06,No,Refrigerated,14.45,53.9,0,None specified,Uncollected
+D0334,Hostel,Hyderabad,Cooked Meals,66.6,6.5,Yes,Room Temperature,6.64,113.2,2,May contain dairy/gluten,Uncollected
+D0335,Household,Karimnagar,Cooked Meals,168.3,6.57,Yes,Frozen,6.47,246.3,1,May contain dairy/gluten,Collected
+D0336,Hostel,Warangal,Vegetables,30.5,3.52,Yes,Room Temperature,3.47,81.5,3,None specified,Collected
+D0337,Hostel,Hyderabad,Bread,87.2,2.8,Yes,Room Temperature,5.65,153.9,4,Contains gluten,Collected
+D0338,Hotel,Warangal,Bread,180.9,3.63,Yes,Room Temperature,8.84,196.4,5,Contains gluten,Collected
+D0339,Supermarket,Karimnagar,Vegetables,169.5,6.79,Yes,Room Temperature,14.79,189.8,0,None specified,Uncollected
+D0340,Household,Secunderabad,Dairy,81.4,0.59,Yes,Room Temperature,7.06,88.9,5,Contains milk,Collected
+D0341,Restaurant,Secunderabad,Packaged Food,153.1,10.91,Yes,Refrigerated,6.91,156.6,3,Check package label,Collected
+D0342,Caterer,Hanamkonda,Fruits,165.0,2.09,Yes,Refrigerated,6.06,219.1,2,None specified,Collected
+D0343,Restaurant,Hanamkonda,Packaged Food,178.0,2.84,No,Refrigerated,9.83,13.7,5,Check package label,Collected
+D0344,Supermarket,Secunderabad,Bread,109.8,6.34,Yes,Room Temperature,4.02,114.6,1,Contains gluten,Uncollected
+D0345,Caterer,Hyderabad,Rice,42.5,8.59,Yes,Refrigerated,9.97,63.8,2,None specified,Collected
+D0346,Supermarket,Warangal,Biryani,52.6,1.37,Yes,Room Temperature,14.23,103.3,3,May contain dairy,Uncollected
+D0347,Hostel,Hyderabad,Cooked Meals,60.5,3.98,Yes,Refrigerated,1.08,109.8,5,May contain dairy/gluten,Collected
+D0348,Caterer,Karimnagar,Vegetables,119.6,11.63,Yes,Room Temperature,0.69,189.2,0,None specified,Uncollected
+D0349,Hostel,Karimnagar,Vegetables,8.5,3.33,Yes,Frozen,1.96,32.5,5,None specified,Collected
+D0350,Restaurant,Hyderabad,Cooked Meals,127.9,3.93,Yes,Refrigerated,10.95,133.0,5,May contain dairy/gluten,Uncollected
+D0351,Restaurant,Secunderabad,Biryani,74.1,10.08,Yes,Refrigerated,17.16,145.4,4,May contain dairy,Collected
+D0352,Caterer,Karimnagar,Fruits,60.5,0.84,Yes,Room Temperature,0.6,128.6,5,None specified,Collected
+D0353,Caterer,Hyderabad,Biryani,176.1,5.71,Yes,Room Temperature,18.76,185.6,3,May contain dairy,Collected
+D0354,Household,Hanamkonda,Biryani,93.1,4.71,No,Room Temperature,2.57,102.1,0,May contain dairy,Collected
+D0355,Supermarket,Karimnagar,Biryani,20.8,3.97,Yes,Refrigerated,16.92,236.8,3,May contain dairy,Collected
+D0356,Household,Hyderabad,Fruits,165.7,3.61,Yes,Frozen,9.92,125.6,1,None specified,Collected
+D0357,Supermarket,Hanamkonda,Fruits,11.4,1.32,Yes,Room Temperature,13.36,147.1,2,None specified,Uncollected
+D0358,Household,Hyderabad,Bread,145.9,3.95,Yes,Refrigerated,10.46,208.1,5,Contains gluten,Collected
+D0359,Hostel,Karimnagar,Cooked Meals,155.2,0.76,Yes,Refrigerated,9.8,76.1,4,May contain dairy/gluten,Uncollected
+D0360,Caterer,Karimnagar,Fruits,71.8,9.43,Yes,Refrigerated,16.78,28.0,0,None specified,Uncollected
+D0361,Restaurant,Karimnagar,Fruits,165.3,4.93,Yes,Room Temperature,15.24,179.9,4,None specified,Collected
+D0362,Supermarket,Warangal,Bread,104.1,5.47,Yes,Room Temperature,9.93,125.9,4,Contains gluten,Collected
+D0363,Supermarket,Karimnagar,Vegetables,93.7,10.75,Yes,Room Temperature,2.68,225.2,4,None specified,Collected
+D0364,Restaurant,Secunderabad,Bread,11.0,7.98,Yes,Refrigerated,2.75,245.8,5,Contains gluten,Collected
+D0365,Household,Hyderabad,Dairy,59.4,0.34,Yes,Room Temperature,16.13,105.8,0,Contains milk,Collected
+D0366,Supermarket,Secunderabad,Dairy,186.3,11.33,Yes,Room Temperature,10.82,109.7,0,Contains milk,Uncollected
+D0367,Hostel,Hyderabad,Rice,79.6,3.04,No,Frozen,9.89,107.9,4,None specified,Collected
+D0368,Caterer,Hanamkonda,Biryani,110.2,1.51,Yes,Refrigerated,13.77,87.9,2,May contain dairy,Collected
+D0369,Restaurant,Hyderabad,Cooked Meals,107.3,9.28,Yes,Refrigerated,17.25,197.6,5,May contain dairy/gluten,Collected
+D0370,Caterer,Hyderabad,Bakery,118.9,6.13,Yes,Room Temperature,12.76,192.2,5,Contains gluten/egg,Uncollected
+D0371,Supermarket,Hyderabad,Packaged Food,14.1,5.35,Yes,Room Temperature,15.38,124.9,3,Check package label,Collected
+D0372,Supermarket,Hanamkonda,Bread,73.7,3.18,Yes,Frozen,15.42,20.7,5,Contains gluten,Collected
+D0373,Restaurant,Hyderabad,Vegetables,145.2,6.68,Yes,Room Temperature,7.45,84.3,4,None specified,Collected
+D0374,Hostel,Secunderabad,Packaged Food,41.7,3.47,Yes,Room Temperature,5.84,80.2,1,Check package label,Collected
+D0375,Hotel,Hyderabad,Vegetables,42.3,10.84,No,Room Temperature,16.12,204.7,4,None specified,Uncollected
+D0376,Restaurant,Hyderabad,Packaged Food,4.0,2.78,Yes,Room Temperature,7.85,31.0,0,Check package label,Uncollected
+D0377,Hotel,Warangal,Bread,88.6,10.64,Yes,Room Temperature,18.12,203.4,5,Contains gluten,Collected
+D0378,Household,Secunderabad,Bakery,176.8,6.82,Yes,Refrigerated,1.86,170.6,5,Contains gluten/egg,Collected
+D0379,Hotel,Hyderabad,Packaged Food,12.3,9.98,Yes,Frozen,1.64,185.8,3,Check package label,Collected
+D0380,Hostel,Hanamkonda,Bread,39.8,8.63,Yes,Frozen,18.58,113.7,1,Contains gluten,Collected
+D0381,Household,Karimnagar,Fruits,63.4,8.44,No,Room Temperature,13.14,173.1,5,None specified,Collected
+D0382,Hotel,Hanamkonda,Bakery,146.9,4.06,No,Room Temperature,7.9,156.2,3,Contains gluten/egg,Collected
+D0383,Household,Hyderabad,Vegetables,128.8,3.0,Yes,Room Temperature,15.22,194.6,3,None specified,Collected
+D0384,Hotel,Hyderabad,Dairy,84.4,2.73,No,Refrigerated,13.61,117.2,1,Contains milk,Uncollected
+D0385,Hostel,Karimnagar,Biryani,152.3,10.32,Yes,Room Temperature,10.86,123.5,4,May contain dairy,Collected
+D0386,Hotel,Hyderabad,Dairy,122.7,9.89,Yes,Refrigerated,2.43,164.5,4,Contains milk,Uncollected
+D0387,Hotel,Karimnagar,Bakery,179.4,5.43,Yes,Refrigerated,16.34,35.9,4,Contains gluten/egg,Collected
+D0388,Hotel,Warangal,Vegetables,164.0,1.81,Yes,Room Temperature,17.39,114.7,2,None specified,Uncollected
+D0389,Restaurant,Karimnagar,Packaged Food,52.1,4.74,Yes,Room Temperature,3.86,243.3,4,Check package label,Collected
+D0390,Restaurant,Secunderabad,Vegetables,55.7,7.53,Yes,Frozen,17.08,19.0,1,None specified,Collected
+D0391,Restaurant,Karimnagar,Packaged Food,26.8,5.59,Yes,Frozen,17.62,85.8,2,Check package label,Collected
+D0392,Hostel,Hyderabad,Bread,68.7,9.42,Yes,Room Temperature,11.21,85.4,4,Contains gluten,Collected
+D0393,Household,Secunderabad,Bakery,199.9,11.97,Yes,Room Temperature,13.3,162.0,2,Contains gluten/egg,Collected
+D0394,Supermarket,Warangal,Bread,82.3,2.5,Yes,Frozen,7.95,35.4,1,Contains gluten,Uncollected
+D0395,Hotel,Warangal,Rice,45.7,5.65,No,Room Temperature,5.99,160.9,4,None specified,Collected
+D0396,Hotel,Hanamkonda,Packaged Food,153.0,5.31,Yes,Room Temperature,14.58,32.8,0,Check package label,Collected
+D0397,Hostel,Karimnagar,Fruits,109.4,3.83,No,Room Temperature,17.31,32.8,5,None specified,Collected
+D0398,Hotel,Karimnagar,Bread,31.6,2.58,Yes,Refrigerated,13.25,184.8,1,Contains gluten,Collected
+D0399,Restaurant,Secunderabad,Rice,77.4,1.02,Yes,Room Temperature,10.48,87.8,3,None specified,Collected
+D0400,Supermarket,Warangal,Cooked Meals,84.1,10.67,No,Room Temperature,3.6,244.6,3,May contain dairy/gluten,Collected
+D0401,Caterer,Warangal,Dairy,151.3,5.18,Yes,Room Temperature,1.54,19.0,1,Contains milk,Collected
+D0402,Hotel,Secunderabad,Vegetables,6.1,6.09,Yes,Refrigerated,9.19,116.8,3,None specified,Collected
+D0403,Restaurant,Hyderabad,Rice,55.3,11.02,No,Frozen,1.46,37.2,1,None specified,Collected
+D0404,Caterer,Hyderabad,Bakery,104.5,9.37,Yes,Refrigerated,11.6,94.3,0,Contains gluten/egg,Collected
+D0405,Supermarket,Hyderabad,Bread,55.2,1.78,Yes,Refrigerated,7.96,249.6,1,Contains gluten,Collected
+D0406,Caterer,Hyderabad,Bakery,126.4,6.89,Yes,Refrigerated,15.27,223.3,4,Contains gluten/egg,Collected
+D0407,Restaurant,Hyderabad,Dairy,97.4,5.45,Yes,Room Temperature,6.46,21.6,4,Contains milk,Uncollected
+D0408,Household,Hyderabad,Fruits,73.6,9.62,Yes,Room Temperature,12.06,145.2,2,None specified,Uncollected
+D0409,Household,Hyderabad,Bakery,189.9,8.76,Yes,Frozen,10.98,165.5,3,Contains gluten/egg,Collected
+D0410,Caterer,Hyderabad,Packaged Food,127.2,8.36,No,Room Temperature,0.59,60.3,5,Check package label,Collected
+D0411,Hostel,Karimnagar,Fruits,27.7,4.25,Yes,Room Temperature,1.91,44.8,3,None specified,Collected
+D0412,Caterer,Warangal,Fruits,112.9,9.71,Yes,Refrigerated,6.16,227.1,1,None specified,Uncollected
+D0413,Hotel,Hyderabad,Rice,156.6,0.87,Yes,Room Temperature,17.7,242.5,5,None specified,Uncollected
+D0414,Hotel,Hanamkonda,Fruits,142.3,2.13,Yes,Room Temperature,3.37,248.1,5,None specified,Collected
+D0415,Household,Hyderabad,Biryani,36.1,4.19,Yes,Frozen,14.36,199.5,3,May contain dairy,Uncollected
+D0416,Hostel,Karimnagar,Dairy,194.5,1.15,Yes,Refrigerated,19.48,169.2,5,Contains milk,Collected
+D0417,Restaurant,Secunderabad,Fruits,90.9,3.01,Yes,Room Temperature,15.92,93.0,5,None specified,Collected
+D0418,Hotel,Hyderabad,Bakery,33.5,10.0,Yes,Frozen,5.24,51.1,4,Contains gluten/egg,Uncollected
+D0419,Household,Warangal,Cooked Meals,37.7,11.39,Yes,Refrigerated,18.21,29.0,0,May contain dairy/gluten,Collected
+D0420,Supermarket,Karimnagar,Biryani,21.5,3.83,Yes,Refrigerated,2.32,176.4,1,May contain dairy,Uncollected
+D0421,Household,Karimnagar,Biryani,161.1,3.36,Yes,Room Temperature,9.63,198.3,3,May contain dairy,Collected
+D0422,Hotel,Warangal,Packaged Food,26.2,3.54,Yes,Room Temperature,17.81,208.3,4,Check package label,Uncollected
+D0423,Hotel,Hanamkonda,Fruits,26.8,3.51,Yes,Refrigerated,13.0,229.3,2,None specified,Collected
+D0424,Household,Hyderabad,Packaged Food,170.4,0.67,Yes,Refrigerated,8.57,221.2,5,Check package label,Uncollected
+D0425,Restaurant,Karimnagar,Packaged Food,70.2,11.14,Yes,Refrigerated,6.21,249.9,5,Check package label,Collected
+D0426,Caterer,Hyderabad,Cooked Meals,8.1,2.76,Yes,Room Temperature,7.81,68.6,3,May contain dairy/gluten,Collected
+D0427,Hotel,Karimnagar,Rice,12.3,5.19,Yes,Room Temperature,10.42,193.2,0,None specified,Collected
+D0428,Household,Hanamkonda,Fruits,30.1,0.36,Yes,Refrigerated,6.72,150.8,0,None specified,Collected
+D0429,Household,Hanamkonda,Bread,44.3,10.33,Yes,Room Temperature,19.39,72.7,3,Contains gluten,Collected
+D0430,Hostel,Warangal,Packaged Food,133.7,8.84,Yes,Refrigerated,18.7,245.7,3,Check package label,Collected
+D0431,Caterer,Hyderabad,Dairy,33.2,11.37,No,Room Temperature,17.48,225.5,4,Contains milk,Collected
+D0432,Supermarket,Hyderabad,Vegetables,25.5,9.43,Yes,Room Temperature,8.73,40.8,3,None specified,Collected
+D0433,Restaurant,Hyderabad,Dairy,153.4,3.94,Yes,Refrigerated,13.98,16.3,2,Contains milk,Collected
+D0434,Supermarket,Hyderabad,Cooked Meals,134.9,3.16,Yes,Refrigerated,18.11,175.2,4,May contain dairy/gluten,Uncollected
+D0435,Caterer,Secunderabad,Cooked Meals,88.2,8.45,Yes,Room Temperature,17.08,155.0,5,May contain dairy/gluten,Collected
+D0436,Caterer,Hyderabad,Bakery,110.8,4.53,Yes,Room Temperature,8.58,234.6,5,Contains gluten/egg,Collected
+D0437,Caterer,Hyderabad,Rice,63.8,6.9,No,Refrigerated,2.69,66.2,5,None specified,Collected
+D0438,Supermarket,Karimnagar,Packaged Food,97.5,0.32,Yes,Room Temperature,1.97,30.3,5,Check package label,Collected
+D0439,Caterer,Karimnagar,Dairy,102.3,0.98,No,Refrigerated,11.75,72.2,1,Contains milk,Collected
+D0440,Household,Karimnagar,Vegetables,78.7,6.54,Yes,Frozen,13.03,14.5,2,None specified,Collected
+D0441,Supermarket,Karimnagar,Cooked Meals,181.5,6.9,Yes,Room Temperature,17.07,18.6,4,May contain dairy/gluten,Uncollected
+D0442,Caterer,Hyderabad,Cooked Meals,5.2,9.08,Yes,Frozen,6.2,229.6,4,May contain dairy/gluten,Collected
+D0443,Household,Hyderabad,Rice,156.9,1.8,Yes,Room Temperature,3.77,94.5,5,None specified,Collected
+D0444,Hostel,Secunderabad,Vegetables,26.6,6.28,Yes,Refrigerated,7.89,108.6,0,None specified,Collected
+D0445,Caterer,Hanamkonda,Vegetables,159.9,2.53,Yes,Room Temperature,7.39,14.4,4,None specified,Collected
+D0446,Supermarket,Hyderabad,Rice,124.0,1.35,Yes,Frozen,3.08,74.9,2,None specified,Collected
+D0447,Hotel,Secunderabad,Cooked Meals,169.0,5.07,Yes,Room Temperature,13.61,203.1,3,May contain dairy/gluten,Uncollected
+D0448,Caterer,Hyderabad,Fruits,21.3,2.17,Yes,Room Temperature,10.42,157.7,2,None specified,Collected
+D0449,Hotel,Hyderabad,Fruits,112.7,2.86,Yes,Frozen,14.56,190.9,5,None specified,Collected
+D0450,Household,Warangal,Rice,101.2,3.98,Yes,Refrigerated,7.38,117.3,5,None specified,Collected
+D0451,Hostel,Hanamkonda,Vegetables,141.8,3.3,Yes,Refrigerated,6.85,84.3,1,None specified,Uncollected
+D0452,Restaurant,Hanamkonda,Packaged Food,107.8,1.28,No,Room Temperature,9.72,125.9,4,Check package label,Collected
+D0453,Hostel,Hyderabad,Rice,109.1,1.31,No,Refrigerated,17.61,87.5,4,None specified,Collected
+D0454,Caterer,Karimnagar,Rice,87.1,2.52,No,Room Temperature,1.29,211.4,4,None specified,Collected
+D0455,Hotel,Hyderabad,Biryani,63.1,0.84,Yes,Room Temperature,16.19,81.4,5,May contain dairy,Collected
+D0456,Hotel,Hyderabad,Dairy,97.5,7.61,Yes,Refrigerated,7.7,168.3,4,Contains milk,Uncollected
+D0457,Supermarket,Karimnagar,Vegetables,25.5,3.63,No,Room Temperature,17.17,42.9,0,None specified,Collected
+D0458,Hotel,Karimnagar,Bakery,192.4,3.54,Yes,Frozen,16.14,174.8,0,Contains gluten/egg,Uncollected
+D0459,Supermarket,Karimnagar,Bakery,143.5,4.15,Yes,Frozen,7.3,229.2,3,Contains gluten/egg,Uncollected
+D0460,Household,Secunderabad,Vegetables,190.6,8.04,No,Refrigerated,14.03,156.1,4,None specified,Collected
+D0461,Restaurant,Hanamkonda,Biryani,46.9,10.48,Yes,Refrigerated,3.61,144.4,1,May contain dairy,Collected
+D0462,Caterer,Hanamkonda,Biryani,176.1,9.17,Yes,Refrigerated,17.98,240.7,3,May contain dairy,Collected
+D0463,Supermarket,Hyderabad,Cooked Meals,162.1,8.8,Yes,Room Temperature,8.39,160.6,5,May contain dairy/gluten,Collected
+D0464,Restaurant,Warangal,Dairy,136.1,5.94,Yes,Refrigerated,9.38,72.3,4,Contains milk,Collected
+D0465,Hotel,Hyderabad,Fruits,125.8,8.4,Yes,Room Temperature,14.26,80.2,0,None specified,Uncollected
+D0466,Hotel,Hyderabad,Bread,64.7,6.74,Yes,Room Temperature,16.51,179.3,1,Contains gluten,Collected
+D0467,Restaurant,Secunderabad,Bread,163.6,2.79,Yes,Refrigerated,5.11,186.5,3,Contains gluten,Collected
+D0468,Hotel,Warangal,Bread,101.3,2.7,Yes,Refrigerated,13.4,82.8,1,Contains gluten,Uncollected
+D0469,Household,Hyderabad,Vegetables,16.0,3.73,Yes,Refrigerated,8.14,92.9,4,None specified,Collected
+D0470,Household,Hyderabad,Bakery,63.9,10.95,Yes,Room Temperature,7.69,247.9,2,Contains gluten/egg,Collected
+D0471,Restaurant,Hanamkonda,Bakery,187.2,6.68,No,Refrigerated,13.96,34.5,1,Contains gluten/egg,Collected
+D0472,Supermarket,Hyderabad,Fruits,170.4,8.87,Yes,Room Temperature,8.05,107.1,1,None specified,Uncollected
+D0473,Supermarket,Karimnagar,Vegetables,196.4,4.32,Yes,Refrigerated,7.25,25.0,5,None specified,Uncollected
+D0474,Restaurant,Warangal,Bread,126.3,5.04,Yes,Refrigerated,16.8,207.1,0,Contains gluten,Uncollected
+D0475,Supermarket,Warangal,Packaged Food,51.0,1.73,Yes,Refrigerated,2.47,32.2,4,Check package label,Uncollected
+D0476,Supermarket,Hanamkonda,Bakery,34.2,2.26,Yes,Room Temperature,13.68,171.8,1,Contains gluten/egg,Collected
+D0477,Household,Secunderabad,Cooked Meals,39.0,9.97,Yes,Room Temperature,5.35,23.6,4,May contain dairy/gluten,Collected
+D0478,Supermarket,Hyderabad,Rice,5.9,7.12,No,Room Temperature,0.8,171.5,0,None specified,Collected
+D0479,Hostel,Hanamkonda,Packaged Food,79.4,4.22,No,Refrigerated,3.75,212.3,5,Check package label,Collected
+D0480,Caterer,Hanamkonda,Bakery,39.9,9.68,Yes,Frozen,12.33,105.7,4,Contains gluten/egg,Collected
+D0481,Hotel,Hyderabad,Biryani,83.5,3.15,No,Room Temperature,14.33,135.3,0,May contain dairy,Collected
+D0482,Hostel,Karimnagar,Bakery,187.1,11.72,No,Refrigerated,0.91,106.4,0,Contains gluten/egg,Collected
+D0483,Supermarket,Secunderabad,Cooked Meals,87.2,4.3,Yes,Refrigerated,1.21,82.1,3,May contain dairy/gluten,Uncollected
+D0484,Household,Hanamkonda,Bread,175.8,4.21,No,Refrigerated,18.1,202.8,5,Contains gluten,Collected
+D0485,Restaurant,Karimnagar,Biryani,121.9,3.91,Yes,Refrigerated,1.93,75.3,5,May contain dairy,Collected
+D0486,Supermarket,Karimnagar,Vegetables,50.9,1.68,No,Refrigerated,17.94,183.5,4,None specified,Uncollected
+D0487,Household,Secunderabad,Dairy,72.5,1.56,Yes,Room Temperature,4.95,59.5,2,Contains milk,Collected
+D0488,Caterer,Secunderabad,Bread,18.6,7.87,Yes,Room Temperature,14.93,70.0,3,Contains gluten,Collected
+D0489,Supermarket,Hanamkonda,Dairy,68.0,10.53,Yes,Room Temperature,6.54,90.8,5,Contains milk,Collected
+D0490,Restaurant,Hanamkonda,Packaged Food,136.2,9.54,Yes,Frozen,17.25,151.4,0,Check package label,Uncollected
+D0491,Household,Hanamkonda,Rice,16.3,1.91,Yes,Frozen,14.16,119.1,5,None specified,Collected
+D0492,Household,Secunderabad,Biryani,42.7,6.66,Yes,Refrigerated,8.34,188.8,2,May contain dairy,Collected
+D0493,Household,Hyderabad,Fruits,77.5,1.49,Yes,Room Temperature,1.99,61.3,1,None specified,Collected
+D0494,Caterer,Karimnagar,Biryani,196.4,0.78,Yes,Room Temperature,14.79,12.6,1,May contain dairy,Collected
+D0495,Supermarket,Karimnagar,Bakery,157.4,7.96,Yes,Room Temperature,12.53,196.4,5,Contains gluten/egg,Uncollected
+D0496,Caterer,Hyderabad,Bakery,147.2,6.54,Yes,Room Temperature,0.56,207.2,5,Contains gluten/egg,Uncollected
+D0497,Hotel,Secunderabad,Bakery,25.0,1.21,Yes,Refrigerated,0.68,24.3,3,Contains gluten/egg,Collected
+D0498,Hotel,Hyderabad,Packaged Food,156.6,0.66,No,Frozen,16.27,156.6,5,Check package label,Collected
+D0499,Supermarket,Hyderabad,Bread,157.5,11.88,Yes,Frozen,5.56,100.8,2,Contains gluten,Uncollected
+D0500,Caterer,Secunderabad,Fruits,121.0,0.6,Yes,Refrigerated,12.9,200.5,5,None specified,Uncollected
+D0501,Restaurant,Hyderabad,Fruits,198.1,5.47,Yes,Room Temperature,9.36,219.9,4,None specified,Uncollected
+D0502,Household,Secunderabad,Bakery,66.4,6.18,Yes,Room Temperature,17.34,214.2,2,Contains gluten/egg,Uncollected
+D0503,Household,Secunderabad,Dairy,188.4,1.63,Yes,Room Temperature,18.38,196.5,3,Contains milk,Collected
+D0504,Supermarket,Warangal,Packaged Food,183.1,2.24,No,Refrigerated,19.94,74.6,4,Check package label,Collected
+D0505,Hotel,Hyderabad,Bakery,4.3,4.38,Yes,Refrigerated,3.5,204.9,4,Contains gluten/egg,Collected
+D0506,Hotel,Hyderabad,Rice,91.1,9.2,Yes,Room Temperature,17.33,138.0,1,None specified,Collected
+D0507,Household,Hanamkonda,Bread,195.5,6.21,Yes,Room Temperature,5.69,22.7,2,Contains gluten,Uncollected
+D0508,Supermarket,Karimnagar,Vegetables,22.4,7.75,No,Room Temperature,12.02,119.7,4,None specified,Collected
+D0509,Caterer,Hanamkonda,Rice,110.5,11.83,Yes,Room Temperature,10.36,236.1,3,None specified,Collected
+D0510,Hotel,Hyderabad,Dairy,195.8,9.27,No,Room Temperature,0.85,223.1,1,Contains milk,Collected
+D0511,Caterer,Hanamkonda,Biryani,112.0,5.35,Yes,Room Temperature,18.69,34.5,4,May contain dairy,Collected
+D0512,Hotel,Warangal,Biryani,39.6,5.5,No,Room Temperature,2.03,188.6,2,May contain dairy,Collected
+D0513,Hotel,Secunderabad,Rice,117.3,7.52,Yes,Refrigerated,13.92,203.4,1,None specified,Collected
+D0514,Hostel,Hyderabad,Bakery,42.5,8.07,Yes,Refrigerated,15.81,75.1,2,Contains gluten/egg,Collected
+D0515,Hotel,Secunderabad,Vegetables,104.9,6.13,Yes,Room Temperature,16.01,123.2,2,None specified,Collected
+D0516,Restaurant,Warangal,Cooked Meals,16.7,7.83,Yes,Room Temperature,3.14,180.6,2,May contain dairy/gluten,Uncollected
+D0517,Supermarket,Karimnagar,Cooked Meals,121.9,0.53,Yes,Room Temperature,9.23,115.4,1,May contain dairy/gluten,Collected
+D0518,Supermarket,Hyderabad,Dairy,104.3,5.3,Yes,Room Temperature,16.67,37.1,4,Contains milk,Collected
+D0519,Caterer,Hanamkonda,Bakery,148.6,3.53,Yes,Room Temperature,6.4,179.4,5,Contains gluten/egg,Collected
+D0520,Hotel,Karimnagar,Fruits,126.9,1.77,Yes,Refrigerated,9.62,228.8,0,None specified,Collected
+D0521,Restaurant,Hyderabad,Fruits,110.8,1.42,Yes,Refrigerated,5.82,166.6,4,None specified,Collected
+D0522,Caterer,Karimnagar,Bread,138.6,7.34,Yes,Refrigerated,9.54,195.7,1,Contains gluten,Uncollected
+D0523,Hostel,Hanamkonda,Vegetables,30.5,6.4,No,Room Temperature,17.81,96.0,0,None specified,Uncollected
+D0524,Caterer,Hyderabad,Vegetables,119.9,3.23,No,Refrigerated,9.37,54.0,0,None specified,Collected
+D0525,Caterer,Hyderabad,Biryani,36.1,5.78,Yes,Room Temperature,11.34,164.3,0,May contain dairy,Collected
+D0526,Hotel,Secunderabad,Packaged Food,185.3,6.03,Yes,Room Temperature,8.38,88.7,5,Check package label,Uncollected
+D0527,Hostel,Hyderabad,Dairy,15.5,2.54,Yes,Refrigerated,9.47,216.4,3,Contains milk,Collected
+D0528,Caterer,Hanamkonda,Cooked Meals,87.2,7.91,Yes,Refrigerated,0.8,39.4,1,May contain dairy/gluten,Collected
+D0529,Restaurant,Hyderabad,Dairy,139.8,9.43,Yes,Frozen,6.03,114.0,5,Contains milk,Collected
+D0530,Restaurant,Hanamkonda,Fruits,92.7,9.55,Yes,Refrigerated,9.01,105.2,5,None specified,Collected
+D0531,Supermarket,Hyderabad,Fruits,20.2,7.33,Yes,Frozen,12.86,235.1,3,None specified,Collected
+D0532,Hostel,Karimnagar,Rice,111.6,6.26,No,Frozen,9.28,46.8,0,None specified,Collected
+D0533,Hostel,Karimnagar,Bread,129.0,0.97,Yes,Refrigerated,7.09,12.4,3,Contains gluten,Collected
+D0534,Supermarket,Karimnagar,Vegetables,141.4,3.63,Yes,Refrigerated,8.07,67.1,3,None specified,Collected
+D0535,Caterer,Secunderabad,Dairy,75.9,1.35,Yes,Refrigerated,5.22,206.9,5,Contains milk,Collected
+D0536,Hostel,Hyderabad,Fruits,113.6,11.57,Yes,Frozen,18.53,60.2,1,None specified,Uncollected
+D0537,Restaurant,Secunderabad,Packaged Food,91.2,1.84,Yes,Refrigerated,10.67,67.8,2,Check package label,Uncollected
+D0538,Restaurant,Hyderabad,Biryani,135.1,2.03,Yes,Room Temperature,0.76,41.2,3,May contain dairy,Collected
+D0539,Hotel,Hyderabad,Cooked Meals,117.5,10.7,Yes,Refrigerated,0.88,181.7,3,May contain dairy/gluten,Collected
+D0540,Hostel,Hyderabad,Bread,106.1,11.34,Yes,Room Temperature,19.47,26.6,0,Contains gluten,Collected
+D0541,Caterer,Warangal,Packaged Food,51.4,9.25,Yes,Room Temperature,4.82,89.5,0,Check package label,Uncollected
+D0542,Supermarket,Secunderabad,Bread,2.4,0.31,Yes,Room Temperature,16.21,77.8,5,Contains gluten,Collected
+D0543,Supermarket,Hanamkonda,Rice,36.5,0.27,Yes,Refrigerated,1.64,143.2,0,None specified,Collected
+D0544,Caterer,Warangal,Fruits,25.2,4.69,Yes,Refrigerated,18.46,185.3,4,None specified,Collected
+D0545,Household,Hyderabad,Biryani,90.9,1.93,Yes,Room Temperature,17.55,137.9,3,May contain dairy,Collected
+D0546,Hotel,Karimnagar,Packaged Food,123.2,0.47,Yes,Room Temperature,11.64,233.4,0,Check package label,Uncollected
+D0547,Supermarket,Warangal,Bread,44.2,5.7,Yes,Room Temperature,0.68,238.3,1,Contains gluten,Collected
+D0548,Hostel,Warangal,Vegetables,187.9,11.33,No,Refrigerated,5.53,96.8,4,None specified,Collected
+D0549,Hotel,Hyderabad,Rice,3.3,4.05,Yes,Room Temperature,8.43,196.6,5,None specified,Collected
+D0550,Hostel,Secunderabad,Vegetables,154.9,8.02,No,Room Temperature,9.47,187.3,2,None specified,Collected
+D0551,Restaurant,Hanamkonda,Biryani,125.8,7.91,Yes,Room Temperature,6.3,224.3,3,May contain dairy,Collected
+D0552,Hotel,Hyderabad,Packaged Food,76.0,3.2,Yes,Room Temperature,1.14,117.5,3,Check package label,Collected
+D0553,Supermarket,Hyderabad,Rice,12.0,7.89,No,Room Temperature,12.01,137.3,1,None specified,Collected
+D0554,Hotel,Hanamkonda,Packaged Food,126.2,2.74,Yes,Refrigerated,10.72,109.8,2,Check package label,Uncollected
+D0555,Hotel,Hanamkonda,Fruits,78.4,1.68,Yes,Room Temperature,6.02,214.1,2,None specified,Uncollected
+D0556,Hotel,Hyderabad,Bakery,187.4,8.49,Yes,Refrigerated,1.24,65.1,5,Contains gluten/egg,Collected
+D0557,Household,Karimnagar,Rice,109.3,1.58,No,Room Temperature,19.89,67.5,5,None specified,Uncollected
+D0558,Hotel,Hyderabad,Vegetables,188.1,11.96,Yes,Room Temperature,9.9,99.4,4,None specified,Collected
+D0559,Hostel,Warangal,Biryani,45.7,2.41,Yes,Room Temperature,15.24,65.3,3,May contain dairy,Collected
+D0560,Restaurant,Karimnagar,Fruits,145.7,7.23,Yes,Refrigerated,9.32,144.6,0,None specified,Collected
+D0561,Caterer,Warangal,Bakery,124.2,5.08,Yes,Frozen,1.34,42.3,5,Contains gluten/egg,Uncollected
+D0562,Hotel,Hanamkonda,Cooked Meals,148.4,1.74,Yes,Frozen,6.54,86.8,1,May contain dairy/gluten,Uncollected
+D0563,Supermarket,Hyderabad,Fruits,44.5,0.58,Yes,Refrigerated,6.74,229.2,1,None specified,Uncollected
+D0564,Hotel,Hyderabad,Biryani,133.7,7.57,No,Room Temperature,16.85,108.2,1,May contain dairy,Uncollected
+D0565,Supermarket,Karimnagar,Bread,100.6,9.73,Yes,Refrigerated,13.26,189.6,5,Contains gluten,Uncollected
+D0566,Hostel,Warangal,Rice,149.1,10.14,Yes,Refrigerated,5.87,37.2,5,None specified,Collected
+D0567,Supermarket,Karimnagar,Packaged Food,66.8,5.92,Yes,Room Temperature,19.37,69.4,1,Check package label,Collected
+D0568,Caterer,Hyderabad,Biryani,178.2,9.39,Yes,Refrigerated,6.77,203.8,5,May contain dairy,Collected
+D0569,Restaurant,Hyderabad,Rice,18.7,8.16,Yes,Room Temperature,19.97,193.1,0,None specified,Collected
+D0570,Supermarket,Hyderabad,Packaged Food,161.8,8.76,Yes,Room Temperature,19.93,102.7,0,Check package label,Collected
+D0571,Supermarket,Hanamkonda,Dairy,172.5,6.04,Yes,Room Temperature,4.23,239.1,4,Contains milk,Collected
+D0572,Restaurant,Hyderabad,Vegetables,163.8,7.69,Yes,Room Temperature,6.6,228.6,3,None specified,Collected
+D0573,Caterer,Karimnagar,Cooked Meals,103.5,9.71,Yes,Refrigerated,9.98,241.0,0,May contain dairy/gluten,Collected
+D0574,Hotel,Warangal,Fruits,88.8,4.93,Yes,Room Temperature,13.45,112.7,4,None specified,Uncollected
+D0575,Supermarket,Karimnagar,Biryani,199.3,9.72,Yes,Room Temperature,10.8,57.4,2,May contain dairy,Uncollected
+D0576,Restaurant,Hyderabad,Cooked Meals,47.4,7.21,Yes,Room Temperature,19.4,160.4,3,May contain dairy/gluten,Collected
+D0577,Hostel,Karimnagar,Bread,110.3,2.2,Yes,Refrigerated,14.62,174.3,0,Contains gluten,Collected
+D0578,Restaurant,Secunderabad,Rice,134.8,0.54,Yes,Refrigerated,4.63,40.1,2,None specified,Collected
+D0579,Hostel,Secunderabad,Rice,140.8,4.51,Yes,Room Temperature,2.55,198.8,4,None specified,Collected
+D0580,Caterer,Secunderabad,Biryani,42.4,6.67,Yes,Room Temperature,13.92,14.3,0,May contain dairy,Uncollected
+D0581,Hotel,Secunderabad,Bakery,131.5,10.12,Yes,Room Temperature,3.59,125.9,0,Contains gluten/egg,Collected
+D0582,Restaurant,Hanamkonda,Bakery,164.0,1.75,Yes,Frozen,15.86,89.4,5,Contains gluten/egg,Collected
+D0583,Household,Hyderabad,Dairy,11.9,9.65,Yes,Room Temperature,6.57,187.7,2,Contains milk,Uncollected
+D0584,Supermarket,Hyderabad,Vegetables,182.5,10.39,Yes,Room Temperature,6.87,85.1,0,None specified,Uncollected
+D0585,Caterer,Karimnagar,Packaged Food,7.8,2.02,Yes,Room Temperature,0.71,208.4,1,Check package label,Collected
+D0586,Restaurant,Hanamkonda,Bread,72.5,10.26,Yes,Refrigerated,14.17,152.8,5,Contains gluten,Collected
+D0587,Supermarket,Secunderabad,Cooked Meals,5.1,11.9,Yes,Refrigerated,2.71,200.5,5,May contain dairy/gluten,Collected
+D0588,Restaurant,Warangal,Bakery,17.3,8.79,Yes,Room Temperature,15.57,247.4,0,Contains gluten/egg,Collected
+D0589,Hostel,Hyderabad,Dairy,182.4,9.47,Yes,Room Temperature,10.09,173.0,5,Contains milk,Collected
+D0590,Restaurant,Hyderabad,Dairy,72.3,11.93,Yes,Room Temperature,15.79,246.4,3,Contains milk,Collected
+D0591,Household,Hanamkonda,Biryani,86.1,7.36,Yes,Refrigerated,11.89,16.9,2,May contain dairy,Collected
+D0592,Restaurant,Warangal,Bread,44.6,3.87,Yes,Refrigerated,2.11,91.2,3,Contains gluten,Collected
+D0593,Restaurant,Hyderabad,Packaged Food,120.2,10.09,Yes,Refrigerated,15.43,35.9,4,Check package label,Collected
+D0594,Household,Warangal,Vegetables,119.8,7.47,Yes,Refrigerated,1.86,73.0,3,None specified,Collected
+D0595,Caterer,Hyderabad,Fruits,75.7,7.08,Yes,Room Temperature,9.83,211.3,1,None specified,Collected
+D0596,Restaurant,Hanamkonda,Biryani,67.9,3.23,Yes,Refrigerated,3.86,17.8,5,May contain dairy,Collected
+D0597,Household,Hyderabad,Packaged Food,177.2,9.14,Yes,Refrigerated,15.17,134.8,5,Check package label,Uncollected
+D0598,Supermarket,Secunderabad,Fruits,77.9,1.21,Yes,Room Temperature,18.28,146.1,1,None specified,Collected
+D0599,Hostel,Hyderabad,Fruits,99.7,11.11,Yes,Refrigerated,11.31,144.7,5,None specified,Uncollected
+D0600,Hostel,Warangal,Bread,58.1,4.08,Yes,Room Temperature,10.78,124.1,3,Contains gluten,Collected
+D0601,Restaurant,Hyderabad,Bread,157.8,1.75,Yes,Room Temperature,15.4,199.7,4,Contains gluten,Collected
+D0602,Caterer,Hyderabad,Cooked Meals,80.7,5.45,Yes,Refrigerated,0.6,42.1,0,May contain dairy/gluten,Collected
+D0603,Caterer,Hyderabad,Dairy,103.7,0.75,Yes,Refrigerated,18.4,84.5,1,Contains milk,Collected
+D0604,Supermarket,Warangal,Packaged Food,52.2,8.29,Yes,Refrigerated,4.35,157.8,3,Check package label,Collected
+D0605,Restaurant,Hanamkonda,Biryani,197.6,10.86,No,Room Temperature,19.69,175.8,3,May contain dairy,Collected
+D0606,Hostel,Hyderabad,Rice,59.7,10.09,Yes,Refrigerated,14.86,107.0,3,None specified,Collected
+D0607,Caterer,Hanamkonda,Biryani,154.6,1.75,Yes,Refrigerated,15.6,220.1,0,May contain dairy,Collected
+D0608,Restaurant,Karimnagar,Cooked Meals,86.6,1.73,No,Room Temperature,13.3,109.7,2,May contain dairy/gluten,Collected
+D0609,Caterer,Secunderabad,Vegetables,42.8,9.81,Yes,Frozen,9.7,106.7,5,None specified,Collected
+D0610,Household,Hyderabad,Dairy,160.3,11.11,Yes,Refrigerated,11.65,18.7,5,Contains milk,Collected
+D0611,Caterer,Warangal,Rice,68.1,5.66,No,Room Temperature,1.4,142.3,4,None specified,Collected
+D0612,Hostel,Hyderabad,Bakery,173.3,6.11,Yes,Refrigerated,12.67,180.1,2,Contains gluten/egg,Collected
+D0613,Hotel,Hyderabad,Vegetables,183.2,3.99,Yes,Room Temperature,12.71,37.5,5,None specified,Collected
+D0614,Supermarket,Karimnagar,Bread,172.2,10.76,No,Room Temperature,17.88,83.3,4,Contains gluten,Collected
+D0615,Supermarket,Hyderabad,Fruits,8.9,7.83,Yes,Room Temperature,10.36,197.5,4,None specified,Collected
+D0616,Hostel,Warangal,Bakery,157.9,3.64,Yes,Frozen,2.0,97.8,3,Contains gluten/egg,Collected
+D0617,Caterer,Hanamkonda,Biryani,83.4,3.76,Yes,Room Temperature,6.47,68.0,1,May contain dairy,Collected
+D0618,Restaurant,Secunderabad,Biryani,175.0,10.72,Yes,Refrigerated,13.28,171.3,3,May contain dairy,Collected
+D0619,Caterer,Hanamkonda,Bread,128.3,0.41,Yes,Room Temperature,5.17,57.2,0,Contains gluten,Collected
+D0620,Hostel,Hyderabad,Cooked Meals,167.1,4.04,Yes,Refrigerated,5.97,225.0,5,May contain dairy/gluten,Collected
+D0621,Supermarket,Hyderabad,Packaged Food,100.9,6.76,Yes,Refrigerated,16.5,35.3,4,Check package label,Collected
+D0622,Caterer,Warangal,Bakery,107.9,1.99,Yes,Refrigerated,11.89,179.6,1,Contains gluten/egg,Collected
+D0623,Supermarket,Hyderabad,Bakery,30.6,1.33,Yes,Room Temperature,10.42,129.9,5,Contains gluten/egg,Collected
+D0624,Restaurant,Hyderabad,Vegetables,157.2,9.83,Yes,Refrigerated,6.71,218.8,4,None specified,Collected
+D0625,Supermarket,Hyderabad,Dairy,85.0,10.76,Yes,Frozen,14.75,40.3,4,Contains milk,Collected
+D0626,Supermarket,Hyderabad,Vegetables,101.0,9.93,Yes,Refrigerated,6.11,172.7,3,None specified,Collected
+D0627,Hotel,Hyderabad,Packaged Food,157.4,10.81,Yes,Room Temperature,14.87,147.3,1,Check package label,Collected
+D0628,Hotel,Hyderabad,Biryani,120.6,6.75,Yes,Frozen,1.87,125.2,1,May contain dairy,Collected
+D0629,Household,Hanamkonda,Biryani,41.8,9.79,Yes,Room Temperature,17.36,127.9,5,May contain dairy,Collected
+D0630,Hotel,Hanamkonda,Biryani,118.9,4.76,Yes,Refrigerated,10.24,183.3,4,May contain dairy,Collected
+D0631,Supermarket,Secunderabad,Biryani,82.7,8.08,Yes,Refrigerated,9.05,235.1,1,May contain dairy,Collected
+D0632,Hostel,Hyderabad,Packaged Food,95.0,11.87,Yes,Room Temperature,12.41,31.9,1,Check package label,Collected
+D0633,Supermarket,Hyderabad,Bread,7.6,2.9,Yes,Room Temperature,12.67,14.7,5,Contains gluten,Collected
+D0634,Hostel,Hyderabad,Dairy,43.6,4.83,Yes,Room Temperature,3.07,203.4,3,Contains milk,Uncollected
+D0635,Hostel,Hanamkonda,Packaged Food,57.6,5.89,No,Refrigerated,15.25,36.0,2,Check package label,Collected
+D0636,Hotel,Secunderabad,Dairy,143.2,1.87,Yes,Refrigerated,5.88,246.8,0,Contains milk,Collected
+D0637,Caterer,Hyderabad,Packaged Food,4.3,1.2,No,Room Temperature,18.15,158.6,2,Check package label,Uncollected
+D0638,Restaurant,Karimnagar,Biryani,82.9,10.0,Yes,Room Temperature,16.45,166.2,1,May contain dairy,Collected
+D0639,Hotel,Hyderabad,Bread,185.0,11.73,Yes,Room Temperature,7.25,57.7,4,Contains gluten,Collected
+D0640,Hotel,Warangal,Bakery,24.2,5.01,No,Room Temperature,16.25,67.7,0,Contains gluten/egg,Uncollected
+D0641,Caterer,Secunderabad,Vegetables,104.3,1.28,Yes,Room Temperature,7.45,168.2,0,None specified,Collected
+D0642,Restaurant,Karimnagar,Fruits,157.7,1.02,Yes,Refrigerated,2.47,228.3,4,None specified,Collected
+D0643,Supermarket,Secunderabad,Bread,188.6,10.72,Yes,Room Temperature,19.26,245.8,0,Contains gluten,Uncollected
+D0644,Household,Secunderabad,Bakery,149.9,5.7,Yes,Refrigerated,13.23,57.5,4,Contains gluten/egg,Uncollected
+D0645,Household,Hyderabad,Cooked Meals,144.7,4.01,Yes,Refrigerated,9.39,42.2,0,May contain dairy/gluten,Collected
+D0646,Supermarket,Secunderabad,Packaged Food,165.6,5.85,Yes,Room Temperature,8.26,23.5,5,Check package label,Collected
+D0647,Hotel,Hyderabad,Cooked Meals,90.3,3.99,Yes,Refrigerated,6.83,218.4,5,May contain dairy/gluten,Collected
+D0648,Restaurant,Karimnagar,Bakery,161.6,6.0,Yes,Refrigerated,19.64,80.7,2,Contains gluten/egg,Collected
+D0649,Hotel,Warangal,Bread,3.6,10.35,Yes,Room Temperature,3.13,10.4,0,Contains gluten,Collected
+D0650,Hostel,Secunderabad,Packaged Food,185.1,7.21,No,Room Temperature,6.64,63.7,3,Check package label,Collected
+D0651,Hotel,Warangal,Fruits,89.8,8.41,Yes,Room Temperature,9.97,91.7,4,None specified,Collected
+D0652,Hotel,Hanamkonda,Biryani,111.6,4.53,Yes,Room Temperature,9.82,247.8,0,May contain dairy,Collected
+D0653,Supermarket,Warangal,Packaged Food,52.5,8.93,Yes,Room Temperature,9.69,135.6,5,Check package label,Collected
+D0654,Supermarket,Secunderabad,Packaged Food,149.0,8.08,No,Room Temperature,3.93,59.1,5,Check package label,Collected
+D0655,Supermarket,Hyderabad,Bread,17.2,1.65,Yes,Room Temperature,3.33,90.4,4,Contains gluten,Collected
+D0656,Household,Hyderabad,Bread,174.8,6.98,Yes,Room Temperature,5.47,89.3,3,Contains gluten,Uncollected
+D0657,Hostel,Hyderabad,Bakery,166.0,3.27,Yes,Room Temperature,18.33,14.7,0,Contains gluten/egg,Uncollected
+D0658,Supermarket,Hyderabad,Rice,44.8,9.7,Yes,Room Temperature,2.7,42.4,0,None specified,Uncollected
+D0659,Restaurant,Karimnagar,Packaged Food,162.2,5.25,Yes,Room Temperature,15.27,176.8,3,Check package label,Uncollected
+D0660,Household,Hyderabad,Vegetables,157.7,11.94,No,Frozen,15.27,38.9,3,None specified,Collected
+D0661,Caterer,Karimnagar,Packaged Food,127.2,1.34,No,Room Temperature,16.29,65.4,3,Check package label,Collected
+D0662,Restaurant,Hyderabad,Bakery,76.0,9.42,Yes,Refrigerated,17.79,94.2,5,Contains gluten/egg,Collected
+D0663,Restaurant,Hyderabad,Dairy,55.8,8.17,Yes,Room Temperature,5.63,191.9,4,Contains milk,Collected
+D0664,Supermarket,Secunderabad,Cooked Meals,47.9,9.27,Yes,Frozen,4.88,149.8,3,May contain dairy/gluten,Collected
+D0665,Caterer,Hanamkonda,Biryani,65.1,3.86,Yes,Room Temperature,9.58,175.4,4,May contain dairy,Collected
+D0666,Caterer,Warangal,Rice,180.9,6.03,Yes,Frozen,5.67,146.1,2,None specified,Collected
+D0667,Household,Hanamkonda,Fruits,17.4,9.61,Yes,Refrigerated,14.82,174.1,0,None specified,Collected
+D0668,Caterer,Secunderabad,Fruits,166.1,2.98,Yes,Room Temperature,12.9,10.7,0,None specified,Collected
+D0669,Hostel,Hyderabad,Fruits,71.1,2.91,Yes,Refrigerated,17.56,233.4,1,None specified,Uncollected
+D0670,Supermarket,Karimnagar,Bread,105.3,6.72,No,Refrigerated,2.11,36.6,2,Contains gluten,Collected
+D0671,Caterer,Karimnagar,Fruits,159.3,6.4,Yes,Room Temperature,18.34,107.5,3,None specified,Uncollected
+D0672,Household,Hanamkonda,Biryani,177.1,3.57,Yes,Refrigerated,6.22,195.0,3,May contain dairy,Collected
+D0673,Hostel,Hyderabad,Cooked Meals,70.3,3.75,Yes,Frozen,10.07,114.5,5,May contain dairy/gluten,Uncollected
+D0674,Hotel,Hanamkonda,Fruits,93.4,3.51,Yes,Room Temperature,9.05,237.2,2,None specified,Collected
+D0675,Hotel,Hyderabad,Packaged Food,84.1,9.32,Yes,Room Temperature,15.33,122.2,3,Check package label,Collected
+D0676,Hostel,Hyderabad,Packaged Food,4.6,7.91,No,Refrigerated,8.7,220.0,1,Check package label,Collected
+D0677,Household,Hyderabad,Bread,60.6,10.03,Yes,Refrigerated,18.9,204.6,4,Contains gluten,Collected
+D0678,Hostel,Warangal,Biryani,92.9,11.71,Yes,Refrigerated,18.1,245.4,0,May contain dairy,Uncollected
+D0679,Supermarket,Karimnagar,Cooked Meals,83.4,5.82,Yes,Refrigerated,17.51,232.4,2,May contain dairy/gluten,Collected
+D0680,Supermarket,Secunderabad,Rice,144.9,1.03,Yes,Room Temperature,1.89,225.5,0,None specified,Uncollected
+D0681,Hotel,Secunderabad,Bakery,78.2,0.82,Yes,Frozen,17.16,185.6,4,Contains gluten/egg,Collected
+D0682,Caterer,Warangal,Cooked Meals,98.9,3.72,Yes,Room Temperature,15.74,98.1,2,May contain dairy/gluten,Collected
+D0683,Household,Hyderabad,Bakery,87.1,11.21,Yes,Room Temperature,2.52,35.5,4,Contains gluten/egg,Collected
+D0684,Hotel,Hyderabad,Dairy,148.6,6.4,Yes,Refrigerated,2.59,175.3,3,Contains milk,Collected
+D0685,Caterer,Karimnagar,Bakery,172.9,3.44,Yes,Refrigerated,2.47,244.9,3,Contains gluten/egg,Collected
+D0686,Caterer,Hyderabad,Vegetables,107.3,4.94,No,Room Temperature,0.72,184.4,3,None specified,Uncollected
+D0687,Supermarket,Karimnagar,Packaged Food,158.3,7.28,Yes,Refrigerated,11.2,232.9,4,Check package label,Uncollected
+D0688,Restaurant,Hanamkonda,Biryani,60.8,7.92,Yes,Room Temperature,19.48,203.0,4,May contain dairy,Uncollected
+D0689,Restaurant,Warangal,Bread,109.2,2.06,Yes,Room Temperature,9.05,49.1,4,Contains gluten,Uncollected
+D0690,Hostel,Secunderabad,Vegetables,70.4,11.73,Yes,Refrigerated,11.04,69.8,0,None specified,Collected
+D0691,Supermarket,Warangal,Bakery,84.0,6.65,Yes,Room Temperature,19.38,92.0,4,Contains gluten/egg,Uncollected
+D0692,Caterer,Karimnagar,Fruits,147.0,1.84,Yes,Room Temperature,5.48,50.4,3,None specified,Collected
+D0693,Household,Karimnagar,Biryani,176.6,10.75,Yes,Room Temperature,17.24,149.6,1,May contain dairy,Uncollected
+D0694,Restaurant,Warangal,Vegetables,26.1,1.13,Yes,Frozen,11.15,244.1,4,None specified,Collected
+D0695,Caterer,Hyderabad,Bread,127.7,10.92,Yes,Room Temperature,11.6,192.8,1,Contains gluten,Collected
+D0696,Restaurant,Hanamkonda,Packaged Food,117.3,11.96,Yes,Room Temperature,7.19,111.6,3,Check package label,Collected
+D0697,Restaurant,Karimnagar,Biryani,25.4,8.48,Yes,Refrigerated,11.45,11.1,4,May contain dairy,Collected
+D0698,Restaurant,Hyderabad,Bread,44.0,9.3,No,Room Temperature,1.93,85.2,0,Contains gluten,Collected
+D0699,Household,Hanamkonda,Dairy,63.6,4.21,Yes,Room Temperature,15.41,136.4,0,Contains milk,Uncollected
+D0700,Supermarket,Hanamkonda,Dairy,35.1,11.31,Yes,Refrigerated,6.05,87.8,1,Contains milk,Collected
+D0701,Household,Secunderabad,Bread,50.3,6.47,Yes,Room Temperature,17.81,36.6,5,Contains gluten,Collected
+D0702,Hotel,Hyderabad,Vegetables,55.0,8.86,Yes,Frozen,7.67,116.3,0,None specified,Uncollected
+D0703,Caterer,Secunderabad,Biryani,68.5,11.11,Yes,Room Temperature,3.29,70.8,0,May contain dairy,Collected
+D0704,Supermarket,Karimnagar,Vegetables,150.4,11.71,Yes,Room Temperature,14.07,228.2,0,None specified,Collected
+D0705,Supermarket,Hyderabad,Rice,115.2,10.04,No,Room Temperature,3.71,34.4,3,None specified,Collected
+D0706,Supermarket,Hyderabad,Bakery,197.3,3.81,Yes,Room Temperature,15.2,21.8,0,Contains gluten/egg,Uncollected
+D0707,Supermarket,Karimnagar,Rice,84.1,11.61,No,Refrigerated,19.38,11.3,2,None specified,Collected
+D0708,Household,Hyderabad,Dairy,151.3,7.63,Yes,Room Temperature,15.7,88.7,4,Contains milk,Collected
+D0709,Supermarket,Karimnagar,Packaged Food,174.6,11.19,Yes,Room Temperature,0.94,168.5,0,Check package label,Collected
+D0710,Hostel,Warangal,Cooked Meals,136.4,8.19,Yes,Refrigerated,12.2,185.3,5,May contain dairy/gluten,Collected
+D0711,Caterer,Hyderabad,Bakery,83.5,3.86,Yes,Refrigerated,14.06,118.8,5,Contains gluten/egg,Collected
+D0712,Supermarket,Karimnagar,Dairy,151.2,4.6,Yes,Room Temperature,16.6,174.2,0,Contains milk,Collected
+D0713,Caterer,Warangal,Vegetables,42.3,6.72,Yes,Room Temperature,1.59,96.4,0,None specified,Collected
+D0714,Hostel,Warangal,Vegetables,66.9,9.53,No,Room Temperature,9.86,170.3,2,None specified,Collected
+D0715,Hostel,Hyderabad,Vegetables,110.2,3.99,Yes,Room Temperature,10.94,19.7,0,None specified,Uncollected
+D0716,Caterer,Hanamkonda,Packaged Food,115.9,7.06,No,Room Temperature,3.8,103.8,0,Check package label,Collected
+D0717,Restaurant,Hyderabad,Rice,6.4,4.31,Yes,Refrigerated,6.79,199.8,4,None specified,Collected
+D0718,Hotel,Hyderabad,Cooked Meals,189.1,9.84,Yes,Refrigerated,9.08,202.7,5,May contain dairy/gluten,Collected
+D0719,Restaurant,Karimnagar,Vegetables,139.9,5.73,No,Room Temperature,16.75,181.9,2,None specified,Uncollected
+D0720,Restaurant,Hyderabad,Bakery,100.1,1.15,Yes,Room Temperature,18.62,59.0,5,Contains gluten/egg,Uncollected
+D0721,Household,Hanamkonda,Biryani,186.8,2.2,Yes,Room Temperature,12.75,69.3,2,May contain dairy,Uncollected
+D0722,Restaurant,Hyderabad,Cooked Meals,88.9,0.97,Yes,Room Temperature,8.2,249.1,5,May contain dairy/gluten,Collected
+D0723,Supermarket,Secunderabad,Packaged Food,196.1,6.12,Yes,Room Temperature,5.45,34.8,0,Check package label,Uncollected
+D0724,Household,Hyderabad,Cooked Meals,103.4,1.5,No,Frozen,19.65,53.4,5,May contain dairy/gluten,Collected
+D0725,Household,Karimnagar,Biryani,24.6,1.59,Yes,Refrigerated,19.67,41.2,5,May contain dairy,Collected
+D0726,Hostel,Warangal,Bakery,153.4,11.31,Yes,Frozen,18.54,88.6,2,Contains gluten/egg,Collected
+D0727,Restaurant,Hyderabad,Biryani,136.4,10.5,Yes,Refrigerated,15.82,60.4,1,May contain dairy,Collected
+D0728,Hostel,Hyderabad,Bread,155.1,5.56,Yes,Room Temperature,6.85,129.4,2,Contains gluten,Uncollected
+D0729,Caterer,Hyderabad,Bakery,190.4,11.83,Yes,Refrigerated,16.43,124.2,2,Contains gluten/egg,Uncollected
+D0730,Hotel,Warangal,Cooked Meals,155.7,0.25,Yes,Room Temperature,8.47,226.4,2,May contain dairy/gluten,Collected
+D0731,Household,Hyderabad,Vegetables,123.0,7.46,No,Room Temperature,6.87,18.3,3,None specified,Collected
+D0732,Caterer,Secunderabad,Cooked Meals,171.7,7.49,Yes,Frozen,15.02,86.8,3,May contain dairy/gluten,Collected
+D0733,Caterer,Warangal,Cooked Meals,135.3,5.62,Yes,Room Temperature,2.05,153.2,3,May contain dairy/gluten,Collected
+D0734,Supermarket,Hyderabad,Bakery,82.8,4.91,Yes,Refrigerated,1.45,155.2,2,Contains gluten/egg,Collected
+D0735,Hotel,Hanamkonda,Bread,177.4,5.6,Yes,Room Temperature,9.24,125.2,1,Contains gluten,Uncollected
+D0736,Caterer,Secunderabad,Cooked Meals,45.9,5.13,Yes,Refrigerated,9.19,205.8,2,May contain dairy/gluten,Uncollected
+D0737,Caterer,Hyderabad,Dairy,143.5,8.83,Yes,Frozen,17.97,25.1,0,Contains milk,Uncollected
+D0738,Hotel,Hyderabad,Fruits,176.5,1.84,Yes,Refrigerated,2.96,205.7,1,None specified,Uncollected
+D0739,Hotel,Hyderabad,Fruits,146.8,2.57,Yes,Refrigerated,2.9,128.7,3,None specified,Collected
+D0740,Caterer,Secunderabad,Cooked Meals,140.1,2.37,Yes,Room Temperature,3.38,42.1,5,May contain dairy/gluten,Collected
+D0741,Hotel,Hanamkonda,Vegetables,151.0,3.33,No,Refrigerated,1.08,222.6,5,None specified,Collected
+D0742,Caterer,Warangal,Packaged Food,94.1,6.42,Yes,Frozen,1.9,165.8,4,Check package label,Collected
+D0743,Caterer,Secunderabad,Packaged Food,175.1,1.56,Yes,Refrigerated,13.37,49.3,1,Check package label,Uncollected
+D0744,Supermarket,Secunderabad,Bakery,42.3,10.45,Yes,Refrigerated,8.92,18.1,3,Contains gluten/egg,Collected
+D0745,Restaurant,Hanamkonda,Fruits,27.2,3.74,Yes,Refrigerated,15.39,43.9,1,None specified,Collected
+D0746,Caterer,Karimnagar,Cooked Meals,58.5,2.16,Yes,Refrigerated,19.86,156.1,1,May contain dairy/gluten,Collected
+D0747,Hostel,Hyderabad,Packaged Food,107.3,8.19,Yes,Refrigerated,13.35,53.0,5,Check package label,Uncollected
+D0748,Household,Hyderabad,Cooked Meals,103.1,0.7,Yes,Refrigerated,1.48,64.2,2,May contain dairy/gluten,Collected
+D0749,Restaurant,Hyderabad,Bakery,164.5,7.53,Yes,Refrigerated,2.54,16.0,0,Contains gluten/egg,Uncollected
+D0750,Restaurant,Hyderabad,Fruits,82.1,8.45,Yes,Room Temperature,17.68,183.5,4,None specified,Collected
+D0751,Restaurant,Warangal,Biryani,97.9,2.78,Yes,Room Temperature,10.79,204.5,3,May contain dairy,Collected
+D0752,Supermarket,Karimnagar,Dairy,4.6,0.74,Yes,Room Temperature,16.58,201.2,1,Contains milk,Collected
+D0753,Caterer,Hyderabad,Dairy,83.1,4.52,Yes,Room Temperature,17.2,40.6,4,Contains milk,Uncollected
+D0754,Supermarket,Hyderabad,Packaged Food,130.3,1.41,No,Room Temperature,18.59,226.8,1,Check package label,Collected
+D0755,Caterer,Warangal,Dairy,5.1,1.62,Yes,Refrigerated,19.02,171.3,5,Contains milk,Uncollected
+D0756,Supermarket,Karimnagar,Biryani,57.6,3.24,Yes,Room Temperature,11.32,225.4,0,May contain dairy,Collected
+D0757,Supermarket,Hyderabad,Cooked Meals,43.2,3.72,Yes,Room Temperature,7.15,117.3,5,May contain dairy/gluten,Collected
+D0758,Household,Warangal,Bakery,10.3,6.48,Yes,Refrigerated,19.26,114.9,4,Contains gluten/egg,Uncollected
+D0759,Hostel,Hyderabad,Biryani,96.9,8.22,Yes,Frozen,11.17,198.3,3,May contain dairy,Uncollected
+D0760,Supermarket,Hyderabad,Bakery,38.0,7.22,Yes,Refrigerated,1.75,32.4,1,Contains gluten/egg,Uncollected
+D0761,Household,Karimnagar,Bakery,149.1,1.99,Yes,Frozen,13.03,135.0,0,Contains gluten/egg,Uncollected
+D0762,Hotel,Karimnagar,Fruits,169.9,2.27,Yes,Refrigerated,11.96,210.7,5,None specified,Uncollected
+D0763,Hostel,Hyderabad,Cooked Meals,110.0,10.58,Yes,Room Temperature,17.97,209.2,4,May contain dairy/gluten,Uncollected
+D0764,Supermarket,Karimnagar,Dairy,196.4,6.81,Yes,Refrigerated,13.24,239.5,5,Contains milk,Uncollected
+D0765,Restaurant,Hanamkonda,Fruits,91.2,10.47,No,Refrigerated,7.31,177.6,1,None specified,Collected
+D0766,Hotel,Karimnagar,Bakery,103.6,4.62,Yes,Room Temperature,19.34,59.9,1,Contains gluten/egg,Collected
+D0767,Hotel,Warangal,Packaged Food,197.9,7.47,Yes,Room Temperature,16.13,14.9,3,Check package label,Uncollected
+D0768,Household,Warangal,Dairy,47.8,6.4,Yes,Refrigerated,12.79,125.1,0,Contains milk,Collected
+D0769,Hotel,Warangal,Dairy,188.6,4.0,Yes,Room Temperature,6.21,133.3,2,Contains milk,Collected
+D0770,Hostel,Hanamkonda,Cooked Meals,10.5,5.77,Yes,Refrigerated,7.78,67.7,5,May contain dairy/gluten,Collected
+D0771,Supermarket,Hyderabad,Bread,90.4,6.15,Yes,Room Temperature,13.56,39.9,1,Contains gluten,Collected
+D0772,Supermarket,Hyderabad,Rice,15.9,2.61,No,Refrigerated,1.9,150.7,4,None specified,Collected
+D0773,Restaurant,Hyderabad,Rice,146.4,3.95,No,Refrigerated,5.51,193.4,5,None specified,Collected
+D0774,Household,Secunderabad,Rice,122.5,9.55,Yes,Room Temperature,14.42,248.4,3,None specified,Uncollected
+D0775,Restaurant,Hyderabad,Bread,141.9,11.01,Yes,Room Temperature,9.86,192.0,3,Contains gluten,Collected
+D0776,Hotel,Hanamkonda,Cooked Meals,76.1,4.48,Yes,Refrigerated,8.35,200.5,1,May contain dairy/gluten,Collected
+D0777,Restaurant,Karimnagar,Bread,75.2,3.86,Yes,Refrigerated,3.45,158.0,1,Contains gluten,Collected
+D0778,Hostel,Hyderabad,Rice,11.0,2.54,Yes,Refrigerated,9.12,246.6,1,None specified,Collected
+D0779,Supermarket,Hanamkonda,Fruits,71.3,8.22,Yes,Room Temperature,15.53,163.6,2,None specified,Collected
+D0780,Hotel,Warangal,Biryani,186.0,4.05,Yes,Refrigerated,5.65,216.5,1,May contain dairy,Collected
+D0781,Restaurant,Karimnagar,Bakery,77.1,11.86,Yes,Room Temperature,0.61,237.0,5,Contains gluten/egg,Collected
+D0782,Household,Hyderabad,Bread,166.6,4.08,Yes,Room Temperature,13.54,233.2,5,Contains gluten,Uncollected
+D0783,Hostel,Hanamkonda,Cooked Meals,168.8,4.88,Yes,Room Temperature,19.47,101.5,0,May contain dairy/gluten,Collected
+D0784,Hostel,Secunderabad,Cooked Meals,75.9,7.34,Yes,Refrigerated,12.33,28.9,4,May contain dairy/gluten,Collected
+D0785,Restaurant,Karimnagar,Biryani,127.1,9.67,Yes,Room Temperature,2.84,51.2,1,May contain dairy,Collected
+D0786,Supermarket,Hanamkonda,Packaged Food,20.9,5.77,Yes,Room Temperature,6.75,24.2,5,Check package label,Collected
+D0787,Restaurant,Warangal,Dairy,22.5,5.22,Yes,Refrigerated,17.42,35.3,5,Contains milk,Collected
+D0788,Hotel,Hanamkonda,Rice,11.6,11.95,No,Refrigerated,5.04,54.3,5,None specified,Collected
+D0789,Restaurant,Karimnagar,Packaged Food,117.0,0.37,No,Room Temperature,12.35,91.9,2,Check package label,Collected
+D0790,Hostel,Hanamkonda,Rice,86.4,10.77,No,Room Temperature,8.35,140.4,4,None specified,Collected
+D0791,Restaurant,Hyderabad,Biryani,110.5,2.0,Yes,Room Temperature,4.55,180.8,3,May contain dairy,Collected
+D0792,Supermarket,Karimnagar,Rice,105.2,9.48,No,Room Temperature,16.36,60.6,5,None specified,Collected
+D0793,Household,Hanamkonda,Biryani,71.3,7.51,Yes,Refrigerated,14.99,171.4,1,May contain dairy,Uncollected
+D0794,Caterer,Hanamkonda,Vegetables,136.1,4.27,Yes,Room Temperature,13.4,179.0,5,None specified,Collected
+D0795,Restaurant,Hyderabad,Packaged Food,152.2,10.52,No,Refrigerated,5.11,144.1,4,Check package label,Collected
+D0796,Supermarket,Hanamkonda,Packaged Food,4.9,0.4,Yes,Refrigerated,2.41,226.9,3,Check package label,Collected
+D0797,Supermarket,Hyderabad,Dairy,43.0,2.91,Yes,Room Temperature,11.74,36.6,2,Contains milk,Collected
+D0798,Household,Hanamkonda,Biryani,143.2,6.91,Yes,Frozen,11.3,52.5,0,May contain dairy,Collected
+D0799,Hostel,Hyderabad,Bread,78.6,4.38,Yes,Room Temperature,4.17,112.9,1,Contains gluten,Collected
+D0800,Supermarket,Hanamkonda,Vegetables,133.2,7.42,No,Room Temperature,1.6,40.4,0,None specified,Uncollected
+D0801,Supermarket,Karimnagar,Fruits,70.7,0.53,Yes,Room Temperature,2.07,145.9,2,None specified,Collected
+D0802,Supermarket,Hyderabad,Rice,79.4,1.62,No,Room Temperature,19.86,105.6,4,None specified,Collected
+D0803,Supermarket,Karimnagar,Vegetables,33.4,1.74,Yes,Room Temperature,15.78,78.3,4,None specified,Collected
+D0804,Hotel,Warangal,Biryani,53.1,2.47,Yes,Room Temperature,18.48,50.8,2,May contain dairy,Uncollected
+D0805,Hotel,Karimnagar,Bakery,121.9,5.65,No,Refrigerated,4.3,90.5,5,Contains gluten/egg,Collected
+D0806,Hostel,Secunderabad,Rice,87.8,9.09,No,Frozen,19.23,155.9,2,None specified,Uncollected
+D0807,Restaurant,Hanamkonda,Cooked Meals,155.3,10.89,Yes,Refrigerated,3.28,148.2,1,May contain dairy/gluten,Uncollected
+D0808,Supermarket,Secunderabad,Packaged Food,170.8,10.07,No,Room Temperature,10.43,49.3,3,Check package label,Uncollected
+D0809,Household,Karimnagar,Biryani,109.2,2.56,Yes,Refrigerated,16.68,40.0,0,May contain dairy,Collected
+D0810,Restaurant,Warangal,Cooked Meals,152.1,5.43,Yes,Refrigerated,7.32,16.4,0,May contain dairy/gluten,Uncollected
+D0811,Household,Hyderabad,Dairy,62.8,2.59,Yes,Refrigerated,8.78,13.0,4,Contains milk,Collected
+D0812,Restaurant,Hanamkonda,Fruits,84.2,3.36,Yes,Refrigerated,3.0,221.2,5,None specified,Collected
+D0813,Hostel,Secunderabad,Fruits,143.1,6.17,Yes,Refrigerated,2.9,20.8,4,None specified,Collected
+D0814,Supermarket,Secunderabad,Cooked Meals,78.5,1.05,Yes,Room Temperature,12.58,185.5,1,May contain dairy/gluten,Collected
+D0815,Supermarket,Secunderabad,Packaged Food,118.5,2.81,Yes,Refrigerated,13.67,219.3,2,Check package label,Uncollected
+D0816,Caterer,Warangal,Dairy,38.7,11.24,No,Room Temperature,15.66,33.5,0,Contains milk,Collected
+D0817,Household,Secunderabad,Bakery,120.8,5.73,Yes,Frozen,11.36,114.7,1,Contains gluten/egg,Collected
+D0818,Restaurant,Hyderabad,Packaged Food,172.6,5.48,Yes,Room Temperature,13.09,241.0,4,Check package label,Collected
+D0819,Restaurant,Warangal,Vegetables,174.0,0.42,No,Room Temperature,0.76,210.2,4,None specified,Collected
+D0820,Hotel,Hyderabad,Fruits,145.4,3.16,Yes,Room Temperature,3.66,127.5,0,None specified,Uncollected
+D0821,Caterer,Hyderabad,Vegetables,149.7,10.43,Yes,Refrigerated,19.71,193.0,4,None specified,Collected
+D0822,Hotel,Hyderabad,Rice,112.5,2.18,No,Room Temperature,1.98,210.0,5,None specified,Collected
+D0823,Hotel,Hyderabad,Bread,117.8,5.13,No,Room Temperature,13.74,93.5,4,Contains gluten,Collected
+D0824,Hotel,Hanamkonda,Biryani,28.5,0.42,Yes,Frozen,3.93,224.1,3,May contain dairy,Uncollected
+D0825,Household,Hyderabad,Dairy,89.9,5.87,No,Frozen,14.48,122.9,2,Contains milk,Collected
+D0826,Household,Warangal,Packaged Food,91.3,0.5,Yes,Room Temperature,14.27,136.7,4,Check package label,Uncollected
+D0827,Hostel,Hyderabad,Fruits,191.8,9.88,No,Room Temperature,5.07,249.9,3,None specified,Collected
+D0828,Hostel,Hyderabad,Vegetables,87.4,9.94,Yes,Refrigerated,5.76,212.4,1,None specified,Collected
+D0829,Hotel,Hyderabad,Rice,110.8,9.51,Yes,Frozen,13.27,96.8,4,None specified,Collected
+D0830,Caterer,Hyderabad,Biryani,107.6,3.58,Yes,Refrigerated,8.11,12.5,5,May contain dairy,Collected
+D0831,Restaurant,Hanamkonda,Biryani,128.1,10.09,Yes,Refrigerated,4.29,160.3,1,May contain dairy,Collected
+D0832,Household,Hanamkonda,Packaged Food,150.2,6.63,Yes,Room Temperature,14.77,178.9,4,Check package label,Collected
+D0833,Caterer,Hanamkonda,Dairy,46.6,4.64,Yes,Refrigerated,3.51,166.2,0,Contains milk,Collected
+D0834,Supermarket,Warangal,Bakery,106.7,7.6,Yes,Refrigerated,17.19,242.3,3,Contains gluten/egg,Collected
+D0835,Household,Hyderabad,Packaged Food,165.5,0.4,No,Refrigerated,10.54,217.1,3,Check package label,Uncollected
+D0836,Household,Karimnagar,Vegetables,93.7,1.93,No,Room Temperature,2.56,117.7,0,None specified,Collected
+D0837,Hostel,Warangal,Bread,57.1,8.97,No,Frozen,14.03,25.1,2,Contains gluten,Collected
+D0838,Restaurant,Warangal,Cooked Meals,131.6,3.12,Yes,Refrigerated,10.62,124.3,5,May contain dairy/gluten,Collected
+D0839,Restaurant,Hyderabad,Bakery,165.1,7.28,Yes,Room Temperature,6.31,175.4,3,Contains gluten/egg,Collected
+D0840,Supermarket,Hyderabad,Dairy,14.5,4.77,Yes,Refrigerated,8.74,155.9,1,Contains milk,Collected
+D0841,Supermarket,Hyderabad,Rice,155.8,10.29,Yes,Refrigerated,6.32,139.2,5,None specified,Collected
+D0842,Household,Hyderabad,Bakery,164.7,11.44,Yes,Refrigerated,5.63,122.5,3,Contains gluten/egg,Collected
+D0843,Hotel,Hanamkonda,Fruits,93.4,10.63,Yes,Refrigerated,3.69,80.5,2,None specified,Uncollected
+D0844,Hostel,Warangal,Dairy,196.7,3.43,Yes,Refrigerated,7.57,76.6,1,Contains milk,Uncollected
+D0845,Hostel,Hanamkonda,Bread,157.8,2.53,Yes,Frozen,5.39,130.1,5,Contains gluten,Collected
+D0846,Household,Secunderabad,Fruits,155.2,5.82,Yes,Room Temperature,13.83,48.5,1,None specified,Collected
+D0847,Caterer,Secunderabad,Bakery,150.1,0.34,No,Room Temperature,13.84,91.8,0,Contains gluten/egg,Collected
+D0848,Hotel,Secunderabad,Cooked Meals,31.8,0.55,Yes,Room Temperature,10.29,87.8,4,May contain dairy/gluten,Collected
+D0849,Household,Karimnagar,Cooked Meals,45.0,6.75,Yes,Refrigerated,15.67,150.9,0,May contain dairy/gluten,Collected
+D0850,Hotel,Hyderabad,Bread,93.9,6.37,Yes,Refrigerated,16.91,26.0,5,Contains gluten,Collected
+D0851,Hotel,Hyderabad,Biryani,54.3,11.94,Yes,Refrigerated,11.81,209.1,4,May contain dairy,Collected
+D0852,Hotel,Hyderabad,Rice,84.2,2.62,Yes,Refrigerated,12.57,145.0,0,None specified,Collected
+D0853,Household,Hanamkonda,Biryani,177.9,3.28,Yes,Refrigerated,6.02,171.0,4,May contain dairy,Collected
+D0854,Hostel,Karimnagar,Cooked Meals,165.2,1.58,No,Frozen,17.95,178.7,3,May contain dairy/gluten,Collected
+D0855,Hostel,Hyderabad,Cooked Meals,126.7,11.03,Yes,Room Temperature,0.97,80.0,1,May contain dairy/gluten,Collected
+D0856,Hotel,Karimnagar,Vegetables,171.9,9.39,No,Refrigerated,7.3,122.9,4,None specified,Collected
+D0857,Caterer,Hyderabad,Fruits,157.2,9.91,Yes,Room Temperature,14.58,239.5,3,None specified,Collected
+D0858,Restaurant,Karimnagar,Bakery,86.9,10.86,Yes,Refrigerated,2.06,194.0,2,Contains gluten/egg,Uncollected
+D0859,Household,Hyderabad,Rice,41.8,6.42,Yes,Refrigerated,4.07,242.7,0,None specified,Uncollected
+D0860,Restaurant,Hyderabad,Bread,103.8,5.55,Yes,Refrigerated,11.99,189.1,2,Contains gluten,Collected
+D0861,Caterer,Warangal,Bakery,147.8,4.13,Yes,Room Temperature,11.42,52.1,5,Contains gluten/egg,Collected
+D0862,Household,Hyderabad,Vegetables,88.4,7.17,Yes,Room Temperature,14.91,25.5,3,None specified,Collected
+D0863,Hotel,Hyderabad,Cooked Meals,134.0,5.59,Yes,Refrigerated,16.35,148.6,2,May contain dairy/gluten,Collected
+D0864,Hostel,Hyderabad,Bread,20.7,5.56,Yes,Refrigerated,3.01,95.9,2,Contains gluten,Collected
+D0865,Restaurant,Secunderabad,Cooked Meals,150.1,11.26,Yes,Room Temperature,0.86,76.1,3,May contain dairy/gluten,Collected
+D0866,Supermarket,Warangal,Rice,162.9,11.81,Yes,Frozen,13.95,203.7,1,None specified,Collected
+D0867,Supermarket,Hyderabad,Fruits,142.0,9.61,Yes,Room Temperature,6.38,98.1,4,None specified,Collected
+D0868,Caterer,Hanamkonda,Bakery,193.5,9.14,Yes,Refrigerated,12.71,86.1,5,Contains gluten/egg,Collected
+D0869,Hotel,Secunderabad,Bakery,165.7,8.25,Yes,Refrigerated,3.44,214.0,5,Contains gluten/egg,Collected
+D0870,Restaurant,Hyderabad,Biryani,180.8,2.2,Yes,Refrigerated,9.65,213.1,0,May contain dairy,Collected
+D0871,Hotel,Warangal,Bread,186.8,0.94,No,Frozen,10.34,95.5,4,Contains gluten,Collected
+D0872,Restaurant,Hyderabad,Vegetables,160.7,8.37,Yes,Refrigerated,11.91,209.8,0,None specified,Collected
+D0873,Caterer,Hyderabad,Biryani,135.5,8.81,Yes,Refrigerated,10.51,214.2,5,May contain dairy,Collected
+D0874,Caterer,Hanamkonda,Rice,3.1,0.8,Yes,Room Temperature,10.17,111.7,4,None specified,Collected
+D0875,Supermarket,Hyderabad,Vegetables,94.2,11.15,No,Room Temperature,6.99,26.0,2,None specified,Collected
+D0876,Hotel,Warangal,Fruits,115.1,1.32,Yes,Room Temperature,1.89,10.4,1,None specified,Uncollected
+D0877,Household,Secunderabad,Fruits,62.2,3.61,No,Refrigerated,2.25,135.6,2,None specified,Collected
+D0878,Supermarket,Hyderabad,Fruits,65.0,8.15,Yes,Room Temperature,8.96,92.6,1,None specified,Collected
+D0879,Hotel,Hanamkonda,Fruits,192.3,2.25,Yes,Room Temperature,7.44,249.3,3,None specified,Collected
+D0880,Supermarket,Hyderabad,Biryani,178.6,0.9,Yes,Room Temperature,10.56,195.4,0,May contain dairy,Collected
+D0881,Household,Karimnagar,Dairy,170.1,4.14,Yes,Room Temperature,6.44,192.7,0,Contains milk,Collected
+D0882,Hostel,Warangal,Vegetables,82.4,9.25,No,Room Temperature,13.91,239.3,3,None specified,Collected
+D0883,Hostel,Secunderabad,Bread,4.7,5.11,Yes,Refrigerated,17.35,223.1,4,Contains gluten,Collected
+D0884,Hostel,Hanamkonda,Rice,17.9,7.92,No,Refrigerated,6.33,86.4,3,None specified,Collected
+D0885,Hostel,Hyderabad,Packaged Food,63.8,7.06,Yes,Refrigerated,4.26,49.8,5,Check package label,Collected
+D0886,Restaurant,Hanamkonda,Cooked Meals,5.1,0.51,Yes,Refrigerated,2.77,189.0,3,May contain dairy/gluten,Collected
+D0887,Hostel,Karimnagar,Bread,5.4,11.87,Yes,Room Temperature,12.52,100.8,1,Contains gluten,Collected
+D0888,Household,Hanamkonda,Cooked Meals,183.5,0.74,Yes,Refrigerated,9.16,123.6,5,May contain dairy/gluten,Collected
+D0889,Caterer,Secunderabad,Vegetables,141.8,11.62,No,Room Temperature,4.17,161.3,3,None specified,Collected
+D0890,Caterer,Karimnagar,Bread,63.2,6.71,No,Room Temperature,13.24,227.9,0,Contains gluten,Uncollected
+D0891,Restaurant,Hyderabad,Fruits,28.3,11.57,Yes,Refrigerated,3.4,110.6,2,None specified,Collected
+D0892,Hostel,Hyderabad,Fruits,103.3,1.6,Yes,Room Temperature,11.31,198.0,1,None specified,Uncollected
+D0893,Hostel,Hanamkonda,Packaged Food,3.1,6.01,Yes,Refrigerated,10.78,74.4,1,Check package label,Collected
+D0894,Hostel,Warangal,Cooked Meals,187.8,2.24,Yes,Room Temperature,14.82,177.5,4,May contain dairy/gluten,Uncollected
+D0895,Supermarket,Secunderabad,Rice,84.1,0.85,Yes,Refrigerated,1.57,10.4,2,None specified,Collected
+D0896,Hotel,Karimnagar,Vegetables,81.7,7.51,Yes,Room Temperature,17.81,219.2,1,None specified,Uncollected
+D0897,Supermarket,Hyderabad,Fruits,79.3,2.69,Yes,Room Temperature,14.21,17.3,3,None specified,Collected
+D0898,Hotel,Hyderabad,Dairy,15.7,7.16,Yes,Refrigerated,4.71,181.1,1,Contains milk,Collected
+D0899,Hostel,Secunderabad,Biryani,128.4,1.57,No,Room Temperature,4.08,21.1,1,May contain dairy,Collected
+D0900,Hostel,Hyderabad,Biryani,147.1,4.15,Yes,Room Temperature,8.92,73.9,1,May contain dairy,Uncollected
+D0901,Supermarket,Secunderabad,Rice,135.9,9.43,Yes,Room Temperature,16.44,129.3,4,None specified,Collected
+D0902,Supermarket,Warangal,Biryani,29.4,5.39,Yes,Refrigerated,16.94,110.8,1,May contain dairy,Uncollected
+D0903,Hotel,Hanamkonda,Cooked Meals,116.6,7.63,Yes,Refrigerated,10.65,56.0,1,May contain dairy/gluten,Collected
+D0904,Caterer,Hyderabad,Fruits,114.8,7.86,Yes,Room Temperature,17.29,90.1,4,None specified,Uncollected
+D0905,Hotel,Hanamkonda,Fruits,173.9,10.16,Yes,Frozen,0.61,184.6,5,None specified,Collected
+D0906,Supermarket,Warangal,Dairy,77.1,4.07,Yes,Refrigerated,1.19,170.6,2,Contains milk,Collected
+D0907,Household,Hanamkonda,Bread,75.6,8.33,Yes,Refrigerated,18.28,27.2,5,Contains gluten,Collected
+D0908,Supermarket,Hyderabad,Biryani,124.5,11.55,Yes,Refrigerated,15.62,189.4,0,May contain dairy,Collected
+D0909,Household,Secunderabad,Cooked Meals,127.3,8.83,Yes,Room Temperature,9.29,22.7,4,May contain dairy/gluten,Collected
+D0910,Restaurant,Karimnagar,Bakery,94.9,6.01,Yes,Refrigerated,15.2,140.3,4,Contains gluten/egg,Collected
+D0911,Supermarket,Hyderabad,Biryani,89.7,7.66,Yes,Room Temperature,19.13,72.4,1,May contain dairy,Collected
+D0912,Restaurant,Hyderabad,Rice,99.8,8.94,Yes,Room Temperature,15.56,151.0,1,None specified,Collected
+D0913,Caterer,Hyderabad,Bread,172.5,7.44,Yes,Frozen,16.93,72.7,0,Contains gluten,Uncollected
+D0914,Hotel,Hanamkonda,Biryani,93.3,0.45,Yes,Refrigerated,15.33,246.4,1,May contain dairy,Collected
+D0915,Household,Hanamkonda,Cooked Meals,188.1,2.54,Yes,Room Temperature,3.78,84.3,3,May contain dairy/gluten,Uncollected
+D0916,Hotel,Warangal,Biryani,101.8,9.77,Yes,Room Temperature,16.75,68.1,1,May contain dairy,Uncollected
+D0917,Restaurant,Hyderabad,Rice,189.9,3.45,Yes,Refrigerated,4.3,76.8,1,None specified,Collected
+D0918,Household,Hyderabad,Bakery,166.9,8.85,Yes,Room Temperature,17.91,225.2,3,Contains gluten/egg,Collected
+D0919,Hotel,Hanamkonda,Vegetables,73.8,4.62,Yes,Room Temperature,9.44,162.7,0,None specified,Collected
+D0920,Supermarket,Warangal,Packaged Food,173.0,6.38,No,Room Temperature,13.7,185.4,3,Check package label,Collected
+D0921,Hostel,Karimnagar,Bakery,23.8,1.05,Yes,Room Temperature,10.2,230.3,4,Contains gluten/egg,Collected
+D0922,Restaurant,Hyderabad,Biryani,185.2,2.38,Yes,Refrigerated,2.33,228.8,3,May contain dairy,Collected
+D0923,Hotel,Hanamkonda,Fruits,127.1,11.5,No,Room Temperature,6.17,187.3,2,None specified,Collected
+D0924,Restaurant,Warangal,Dairy,12.8,10.71,Yes,Refrigerated,19.68,57.5,4,Contains milk,Collected
+D0925,Restaurant,Warangal,Fruits,129.6,7.91,Yes,Room Temperature,19.23,212.4,1,None specified,Uncollected
+D0926,Household,Secunderabad,Bakery,194.9,5.65,Yes,Refrigerated,6.75,58.9,4,Contains gluten/egg,Collected
+D0927,Household,Hanamkonda,Fruits,15.8,8.19,Yes,Frozen,19.93,188.3,0,None specified,Collected
+D0928,Hostel,Karimnagar,Cooked Meals,111.8,7.52,Yes,Refrigerated,16.99,174.5,0,May contain dairy/gluten,Uncollected
+D0929,Supermarket,Hyderabad,Fruits,150.1,6.93,Yes,Refrigerated,12.41,192.1,3,None specified,Collected
+D0930,Restaurant,Hyderabad,Bread,162.4,0.95,Yes,Frozen,1.28,137.8,4,Contains gluten,Collected
+D0931,Hotel,Secunderabad,Vegetables,83.9,7.69,Yes,Room Temperature,18.08,163.3,1,None specified,Collected
+D0932,Caterer,Hanamkonda,Biryani,42.4,9.28,No,Refrigerated,11.37,238.8,0,May contain dairy,Collected
+D0933,Restaurant,Hyderabad,Fruits,10.4,11.93,Yes,Refrigerated,17.44,34.3,5,None specified,Collected
+D0934,Restaurant,Hyderabad,Rice,116.8,0.38,Yes,Room Temperature,16.77,84.1,1,None specified,Uncollected
+D0935,Hostel,Hyderabad,Vegetables,91.7,8.83,No,Room Temperature,16.74,156.7,5,None specified,Collected
+D0936,Supermarket,Karimnagar,Vegetables,189.9,6.97,Yes,Frozen,14.11,241.4,2,None specified,Uncollected
+D0937,Caterer,Hyderabad,Fruits,14.0,5.35,Yes,Refrigerated,6.18,32.9,5,None specified,Collected
+D0938,Household,Hyderabad,Vegetables,137.7,1.75,Yes,Room Temperature,7.06,15.4,0,None specified,Collected
+D0939,Household,Hyderabad,Dairy,6.9,5.06,Yes,Room Temperature,6.52,23.4,3,Contains milk,Uncollected
+D0940,Hotel,Hyderabad,Fruits,35.9,4.41,Yes,Refrigerated,0.89,22.6,2,None specified,Collected
+D0941,Caterer,Hyderabad,Cooked Meals,91.8,3.81,Yes,Refrigerated,11.86,227.9,4,May contain dairy/gluten,Collected
+D0942,Household,Warangal,Bakery,92.1,8.84,Yes,Refrigerated,14.13,183.1,1,Contains gluten/egg,Collected
+D0943,Hotel,Hyderabad,Bread,137.8,8.48,Yes,Refrigerated,17.15,172.5,0,Contains gluten,Collected
+D0944,Supermarket,Secunderabad,Packaged Food,182.2,7.17,Yes,Refrigerated,3.23,135.4,2,Check package label,Collected
+D0945,Hotel,Hyderabad,Vegetables,128.5,11.28,No,Refrigerated,11.11,197.7,2,None specified,Collected
+D0946,Household,Warangal,Cooked Meals,190.8,4.36,Yes,Refrigerated,0.66,47.4,0,May contain dairy/gluten,Collected
+D0947,Hostel,Karimnagar,Biryani,176.6,3.11,Yes,Refrigerated,2.35,104.1,4,May contain dairy,Uncollected
+D0948,Hostel,Hanamkonda,Biryani,117.7,7.96,No,Refrigerated,1.56,127.6,4,May contain dairy,Collected
+D0949,Hostel,Warangal,Bread,167.1,2.59,Yes,Room Temperature,14.65,36.5,3,Contains gluten,Uncollected
+D0950,Household,Hyderabad,Vegetables,129.2,3.95,No,Room Temperature,2.08,110.7,5,None specified,Collected
+D0951,Hostel,Hyderabad,Dairy,17.6,2.89,Yes,Frozen,14.47,86.0,4,Contains milk,Collected
+D0952,Caterer,Hanamkonda,Bread,148.6,1.06,Yes,Room Temperature,5.37,18.5,3,Contains gluten,Uncollected
+D0953,Supermarket,Karimnagar,Vegetables,20.8,9.97,Yes,Room Temperature,17.62,42.8,5,None specified,Collected
+D0954,Hotel,Hanamkonda,Cooked Meals,119.6,3.24,Yes,Room Temperature,16.36,193.4,2,May contain dairy/gluten,Uncollected
+D0955,Hotel,Hanamkonda,Bakery,141.1,5.81,Yes,Refrigerated,19.18,14.3,0,Contains gluten/egg,Collected
+D0956,Household,Secunderabad,Dairy,15.2,0.76,Yes,Room Temperature,17.73,234.2,4,Contains milk,Collected
+D0957,Hostel,Warangal,Packaged Food,47.7,8.47,Yes,Room Temperature,18.7,30.7,3,Check package label,Uncollected
+D0958,Hostel,Hyderabad,Biryani,183.3,4.13,Yes,Room Temperature,17.25,201.8,2,May contain dairy,Collected
+D0959,Restaurant,Hanamkonda,Rice,124.0,9.0,Yes,Refrigerated,14.02,225.7,4,None specified,Uncollected
+D0960,Supermarket,Karimnagar,Cooked Meals,50.8,5.1,Yes,Room Temperature,3.82,235.9,1,May contain dairy/gluten,Uncollected
+D0961,Caterer,Hyderabad,Biryani,138.8,2.55,Yes,Room Temperature,5.8,218.2,2,May contain dairy,Collected
+D0962,Hotel,Hanamkonda,Fruits,120.2,6.28,Yes,Room Temperature,4.65,79.0,4,None specified,Collected
+D0963,Restaurant,Hyderabad,Rice,101.3,1.78,Yes,Refrigerated,12.27,89.9,2,None specified,Collected
+D0964,Restaurant,Warangal,Biryani,195.3,5.43,No,Room Temperature,10.32,112.4,0,May contain dairy,Uncollected
+D0965,Household,Hyderabad,Bread,137.3,3.98,Yes,Room Temperature,17.41,43.4,0,Contains gluten,Uncollected
+D0966,Hotel,Warangal,Dairy,76.3,10.97,Yes,Refrigerated,19.08,15.3,0,Contains milk,Collected
+D0967,Household,Secunderabad,Biryani,160.4,0.97,Yes,Frozen,8.39,218.6,5,May contain dairy,Collected
+D0968,Caterer,Hyderabad,Packaged Food,177.1,8.4,Yes,Refrigerated,10.37,143.0,1,Check package label,Uncollected
+D0969,Restaurant,Hanamkonda,Bakery,26.8,2.4,Yes,Frozen,19.44,156.1,0,Contains gluten/egg,Collected
+D0970,Restaurant,Secunderabad,Bread,41.7,4.0,Yes,Refrigerated,5.89,232.5,1,Contains gluten,Uncollected
+D0971,Supermarket,Karimnagar,Cooked Meals,44.8,5.13,No,Room Temperature,15.95,169.6,0,May contain dairy/gluten,Collected
+D0972,Caterer,Hyderabad,Cooked Meals,138.9,10.92,Yes,Refrigerated,4.89,175.8,5,May contain dairy/gluten,Uncollected
+D0973,Restaurant,Hyderabad,Cooked Meals,121.4,3.1,Yes,Room Temperature,13.79,198.9,2,May contain dairy/gluten,Collected
+D0974,Caterer,Hyderabad,Cooked Meals,124.6,1.32,Yes,Refrigerated,5.45,37.9,4,May contain dairy/gluten,Collected
+D0975,Hotel,Karimnagar,Bakery,188.3,3.99,Yes,Room Temperature,17.73,96.4,4,Contains gluten/egg,Collected
+D0976,Hostel,Karimnagar,Biryani,155.6,1.48,Yes,Room Temperature,11.45,242.4,0,May contain dairy,Collected
+D0977,Restaurant,Warangal,Vegetables,27.3,1.76,Yes,Frozen,4.13,231.5,4,None specified,Uncollected
+D0978,Supermarket,Secunderabad,Biryani,70.8,6.99,Yes,Room Temperature,4.88,222.2,0,May contain dairy,Collected
+D0979,Hotel,Warangal,Fruits,88.2,0.97,Yes,Refrigerated,10.13,118.5,0,None specified,Uncollected
+D0980,Caterer,Hanamkonda,Dairy,80.4,0.61,Yes,Room Temperature,19.25,215.7,3,Contains milk,Collected
+D0981,Household,Hyderabad,Rice,134.5,8.64,Yes,Room Temperature,15.51,21.6,3,None specified,Collected
+D0982,Hotel,Secunderabad,Vegetables,178.6,4.5,Yes,Refrigerated,10.02,45.6,3,None specified,Collected
+D0983,Restaurant,Hyderabad,Vegetables,62.6,1.72,Yes,Refrigerated,7.09,109.4,1,None specified,Collected
+D0984,Caterer,Secunderabad,Biryani,111.3,3.23,Yes,Refrigerated,11.21,126.0,3,May contain dairy,Collected
+D0985,Hostel,Secunderabad,Vegetables,158.3,7.79,Yes,Room Temperature,15.09,73.2,0,None specified,Collected
+D0986,Hotel,Secunderabad,Fruits,84.4,3.49,Yes,Refrigerated,15.79,95.6,5,None specified,Uncollected
+D0987,Restaurant,Hyderabad,Rice,35.3,6.06,Yes,Refrigerated,6.83,49.1,5,None specified,Collected
+D0988,Supermarket,Hyderabad,Packaged Food,96.0,1.68,Yes,Refrigerated,14.56,127.4,2,Check package label,Collected
+D0989,Household,Hyderabad,Bakery,12.9,7.16,Yes,Room Temperature,13.33,200.5,3,Contains gluten/egg,Collected
+D0990,Caterer,Hyderabad,Biryani,188.6,3.96,Yes,Frozen,19.2,168.7,5,May contain dairy,Collected
+D0991,Hotel,Hyderabad,Bakery,16.8,7.62,Yes,Refrigerated,18.66,35.9,3,Contains gluten/egg,Uncollected
+D0992,Hotel,Karimnagar,Packaged Food,88.8,9.75,Yes,Frozen,15.89,127.0,2,Check package label,Collected
+D0993,Hostel,Hanamkonda,Biryani,106.9,7.44,Yes,Refrigerated,14.61,177.4,5,May contain dairy,Collected
+D0994,Hostel,Hyderabad,Biryani,197.1,3.73,No,Refrigerated,5.84,137.2,0,May contain dairy,Collected
+D0995,Supermarket,Hyderabad,Rice,34.9,3.25,No,Room Temperature,17.0,104.0,1,None specified,Collected
+D0996,Household,Warangal,Bakery,24.7,4.1,Yes,Room Temperature,8.84,159.3,3,Contains gluten/egg,Collected
+D0997,Supermarket,Hanamkonda,Cooked Meals,3.7,2.18,Yes,Refrigerated,5.81,242.5,5,May contain dairy/gluten,Collected
+D0998,Restaurant,Warangal,Bakery,32.8,2.38,Yes,Room Temperature,7.99,32.8,5,Contains gluten/egg,Collected
+D0999,Restaurant,Karimnagar,Dairy,43.0,9.54,Yes,Room Temperature,16.8,103.6,2,Contains milk,Collected
+D1000,Supermarket,Warangal,Dairy,126.9,4.77,Yes,Room Temperature,3.4,107.6,0,Contains milk,Uncollected

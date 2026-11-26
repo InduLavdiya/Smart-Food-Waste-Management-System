@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Smart Food Waste</title>
+<meta name="description" content="About the Smart Food Waste student capstone prototype, its limits and its data.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/public.css">
+</head>
+<body data-pub="about">
+<a class="skip" href="#main">Skip to content</a>
+<div id="pub-nav"></div>
+<main id="main">
+
+<section class="section"><div class="prose">
+  <h1>About this project</h1>
+  <p class="lead muted">Smart Food Waste is a student capstone prototype exploring how surplus food can be matched with verified receiving organizations before it is wasted.</p>
+  <h2>What it does</h2>
+  <p>Donors list surplus food. Verified receiving organizations request it. A priority engine uses a risk prediction plus simple rules (time, receivers, distance, capacity) to recommend an action when a donation might go uncollected. Admins verify organizations and monitor the system.</p>
+  <h2>What it is not</h2>
+  <div class="banner warn"><ul style="margin:.2rem 0 .2rem 1.1rem;padding:0">
+    <li>It is <b>not a live service</b>. Nobody should rely on it to move real food.</li>
+    <li>There are <b>no real NGO partnerships</b>. Organizations you see are demo or self-registered test entries.</li>
+    <li>The accounts pre-loaded for demonstration are <b>demo accounts</b> and are flagged as such.</li>
+    <li>The ML model was trained on <b>synthetic data</b> (1,000 generated records) and is <b>not validated</b> against real-world outcomes.</li>
+    <li>Priority thresholds are configurable <b>demo rules</b>, not tested policy.</li>
+  </ul></div>
+  <h2>Food-safety stance</h2>
+  <p>The app never certifies food as safe. Donors are responsible for accurate details (preparation time, storage, ingredients, allergens). Where rules detect an obvious problem, such as an expired deadline, the donation is closed or held regardless of the ML prediction.</p>
+  <h2>Technology</h2>
+  <p>Plain HTML, CSS and JavaScript front end; a Node.js and Express API with a MongoDB-compatible database; and a separate Python service that serves the risk model. Everything is designed to run locally without external services.</p>
+  <h2>Privacy</h2>
+  <p>Contact details of donors and receivers are shared with each other only after a request has been accepted. Passwords are stored hashed. Do not enter sensitive personal data into this prototype.</p>
+  <div class="row mt"><a class="btn primary" href="how-it-works.html">How it works</a><a class="btn" href="register.html">Create an account</a></div>
+</div></section>
+
+</main>
+<div id="pub-footer"></div>
+<script src="js/common.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>

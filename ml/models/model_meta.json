@@ -1,0 +1,111 @@
+{
+  "model_name": "Logistic Regression",
+  "threshold": 0.36,
+  "risk_bands": {
+    "low_max": 0.384,
+    "high_min": 0.585
+  },
+  "features": [
+    "donor_type",
+    "city",
+    "food_category",
+    "perishable",
+    "storage_condition",
+    "allergen_info",
+    "quantity_kg",
+    "time_remaining_hours",
+    "distance_km",
+    "receiver_capacity_kg",
+    "suitable_receiver_count"
+  ],
+  "categorical_features": [
+    "donor_type",
+    "city",
+    "food_category",
+    "perishable",
+    "storage_condition",
+    "allergen_info"
+  ],
+  "numeric_features": [
+    "quantity_kg",
+    "time_remaining_hours",
+    "distance_km",
+    "receiver_capacity_kg",
+    "suitable_receiver_count"
+  ],
+  "categories": {
+    "donor_type": [
+      "Caterer",
+      "Hostel",
+      "Hotel",
+      "Household",
+      "Restaurant",
+      "Supermarket"
+    ],
+    "city": [
+      "Hanamkonda",
+      "Hyderabad",
+      "Karimnagar",
+      "Secunderabad",
+      "Warangal"
+    ],
+    "food_category": [
+      "Bakery",
+      "Biryani",
+      "Bread",
+      "Cooked Meals",
+      "Dairy",
+      "Fruits",
+      "Packaged Food",
+      "Rice",
+      "Vegetables"
+    ],
+    "perishable": [
+      "No",
+      "Yes"
+    ],
+    "storage_condition": [
+      "Frozen",
+      "Refrigerated",
+      "Room Temperature"
+    ],
+    "allergen_info": [
+      "Check package label",
+      "Contains gluten",
+      "Contains gluten/egg",
+      "Contains milk",
+      "May contain dairy",
+      "May contain dairy/gluten",
+      "None specified"
+    ]
+  },
+  "numeric_ranges_in_training": {
+    "quantity_kg": [
+      2.1,
+      199.9
+    ],
+    "time_remaining_hours": [
+      0.25,
+      11.97
+    ],
+    "distance_km": [
+      0.53,
+      20.0
+    ],
+    "receiver_capacity_kg": [
+      10.4,
+      249.9
+    ],
+    "suitable_receiver_count": [
+      0.0,
+      5.0
+    ]
+  },
+  "label_map": {
+    "0": "Collected",
+    "1": "Uncollected"
+  },
+  "sklearn_version": "1.9.1",
+  "trained_on": "synthetic prototype dataset (1,000 records)",
+  "trained_at": "2026-11-07T00:58:02.619886+00:00"
+}
